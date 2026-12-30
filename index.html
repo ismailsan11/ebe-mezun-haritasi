@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="İnönü Üniversitesi Eğitim Bilimleri Enstitüsü Akademisyen Mezun Haritası — 240 doğrulanmış akademisyen, 60 üniversite, 51 il." />
+  <title>Mezun Haritası | İnönü Üniversitesi Eğitim Bilimleri Enstitüsü</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #F5F7F8; }
+    .page-shell { max-width: 1380px; margin: 0 auto; padding: 14px; }
+    body.embed-mode { background: transparent; }
+    body.embed-mode .page-shell { max-width: 100%; padding: 4px; }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+<!-- İnönü Üniversitesi Eğitim Bilimleri Enstitüsü — Mezun Haritası (Kurumsal Kimlik Uyumlu, 240 Doğrulanmış Mezun) -->
+<style>
+  #ebe-map-app {
+    --em-turkuaz: #006482;
+    --em-turkuaz-dark: #004A61;
+    --em-turkuaz-light: #007E9E;
+    --em-sari: #FAB900;
+    --em-sari-text: #8F6500;
+    --em-sari-bg: rgba(250, 185, 0, 0.16);
+    --em-turkuaz-bg: rgba(0, 100, 130, 0.12);
+    --em-cool-gray: #A0A0A0;
+    --em-silver: #C6C6C6;
+    --em-bg: #F5F7F8;
+    --em-card: #FFFFFF;
+    --em-surface: #EFF3F5;
+    --em-surface-hover: #E3ECEF;
+    --em-border: #C6C6C6;
+    --em-border-soft: #DCE2E5;
+    --em-text: #11191D;
+    --em-muted: #55636B;
+    --em-sea: #E6F1F5;
+    --em-land: #E3E7E9;
+    --em-shadow: 0 1px 3px rgba(0, 50, 68, 0.07);
+    --em-shadow-lg: 0 12px 26px -6px rgba(0, 50, 68, 0.22);
+    --em-font-display: "Futura", "Futura Md BT", "Century Gothic", "Avenir Next", "Trebuchet MS", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --em-font-body: "Futura", "Futura Md BT", "Avenir Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-family: var(--em-font-body);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--em-text);
+    background: var(--em-bg);
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: left;
+  }
+  #ebe-map-app.em-dark {
+    --em-turkuaz: #0D96BD;
+    --em-turkuaz-dark: #006482;
+    --em-turkuaz-light: #38BDF8;
+    --em-sari: #FAB900;
+    --em-sari-text: #FCD34D;
+    --em-sari-bg: rgba(250, 185, 0, 0.18);
+    --em-turkuaz-bg: rgba(13, 150, 189, 0.22);
+    --em-bg: #0B1419;
+    --em-card: #122027;
+    --em-surface: #182A33;
+    --em-surface-hover: #213844;
+    --em-border: #2C434F;
+    --em-border-soft: #233742;
+    --em-text: #F1F6F8;
+    --em-muted: #A0B3BC;
+    --em-sea: #081015;
+    --em-land: #1D303A;
+    --em-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    --em-shadow-lg: 0 14px 30px rgba(0, 0, 0, 0.55);
+  }
+  #ebe-map-app *, #ebe-map-app *::before, #ebe-map-app *::after { box-sizing: border-box; }
+  #ebe-map-app .em-hidden { display: none !important; }
+
+  /* Kurumsal Başlık Şeridi (Pantone 315 C Turkuaz + Pantone 7549 C Kayısı Sarısı) */
+  #ebe-map-app .em-banner {
+    background: linear-gradient(135deg, #004A61 0%, #006482 62%, #007A99 100%);
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 4px solid #FAB900;
+    box-shadow: var(--em-shadow);
+  }
+  #ebe-map-app .em-banner-left { min-width: 0; flex: 1 1 340px; }
+  #ebe-map-app .em-eyebrow {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    margin-bottom: 6px; font-size: 12px; font-family: var(--em-font-display);
+  }
+  #ebe-map-app .em-pill-inst {
+    display: inline-flex; align-items: center; gap: 7px; padding: 3px 11px;
+    border-radius: 999px; background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(250, 185, 0, 0.55); color: #FFFFFF;
+    font-weight: 600; letter-spacing: 0.02em;
+  }
+  #ebe-map-app .em-pill-dot { width: 8px; height: 8px; border-radius: 999px; background: #FAB900; display: inline-block; }
+  #ebe-map-app .em-banner-title {
+    margin: 0; font-family: var(--em-font-display); font-size: 20px; font-weight: 700;
+    color: #FFFFFF; line-height: 1.25; letter-spacing: 0.01em;
+  }
+  #ebe-map-app .em-banner-sub { margin: 4px 0 0; font-size: 12.5px; color: rgba(255, 255, 255, 0.88); }
+  #ebe-map-app .em-banner-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  /* Butonlar */
+  #ebe-map-app .em-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 600;
+    font-family: var(--em-font-display); cursor: pointer; border: 1px solid var(--em-border);
+    background: var(--em-card); color: var(--em-text); line-height: 1.25; white-space: nowrap;
+    text-decoration: none; transition: background 140ms ease, border-color 140ms ease;
+  }
+  #ebe-map-app .em-btn:hover { background: var(--em-surface); border-color: var(--em-turkuaz); }
+  #ebe-map-app .em-btn-hdr { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.34); color: #FFFFFF; }
+  #ebe-map-app .em-btn-hdr:hover { background: rgba(255, 255, 255, 0.24); border-color: #FAB900; }
+  #ebe-map-app .em-btn-accent { background: #FAB900; border-color: #FAB900; color: #000000; font-weight: 700; }
+  #ebe-map-app .em-btn-accent:hover { background: #E3A700; border-color: #E3A700; }
+  #ebe-map-app .em-btn-icon { width: 30px; height: 30px; padding: 0; font-size: 15px; }
+
+  /* KPI Kartları */
+  #ebe-map-app .em-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  #ebe-map-app .em-kpi {
+    background: var(--em-card); border: 1px solid var(--em-border-soft);
+    border-top: 3px solid var(--em-turkuaz);
+    border-radius: 10px; padding: 12px 14px; box-shadow: var(--em-shadow);
+  }
+  #ebe-map-app .em-kpi.em-kpi-gold { border-top-color: #FAB900; }
+  #ebe-map-app .em-kpi-top {
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    font-size: 12px; color: var(--em-muted); font-weight: 600; font-family: var(--em-font-display);
+  }
+  #ebe-map-app .em-chip {
+    padding: 2px 8px; border-radius: 999px; background: var(--em-surface);
+    color: var(--em-text); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums;
+  }
+  #ebe-map-app .em-kpi-val {
+    font-family: var(--em-font-display); font-size: 25px; font-weight: 700;
+    font-variant-numeric: tabular-nums; margin-top: 3px; line-height: 1.15; color: var(--em-text);
+  }
+  #ebe-map-app .em-kpi-sub { margin-top: 4px; font-size: 12px; color: var(--em-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #ebe-map-app .em-kpi-sub b { color: var(--em-text); }
+
+  /* Kartlar & Filtreler */
+  #ebe-map-app .em-card {
+    background: var(--em-card); border: 1px solid var(--em-border-soft);
+    border-radius: 10px; box-shadow: var(--em-shadow);
+  }
+  #ebe-map-app .em-filters { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  #ebe-map-app .em-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  #ebe-map-app .em-seg {
+    display: inline-flex; flex-wrap: wrap; background: var(--em-surface);
+    border: 1px solid var(--em-border-soft); border-radius: 8px; padding: 3px; gap: 2px;
+  }
+  #ebe-map-app .em-seg-btn {
+    padding: 5px 10px; border: 0; border-radius: 6px; background: transparent;
+    color: var(--em-muted); font-size: 12px; font-weight: 600;
+    font-family: var(--em-font-display); cursor: pointer; transition: background 140ms ease, color 140ms ease;
+  }
+  #ebe-map-app .em-seg-btn:hover { color: var(--em-text); }
+  #ebe-map-app .em-seg-btn.em-active { background: var(--em-turkuaz); color: #FFFFFF; }
+  #ebe-map-app .em-search-wrap { position: relative; flex: 1 1 200px; min-width: 170px; }
+  #ebe-map-app .em-search-ico { position: absolute; left: 9px; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; color: var(--em-muted); pointer-events: none; }
+  #ebe-map-app .em-input, #ebe-map-app .em-select {
+    width: 100%; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--em-border);
+    background: var(--em-surface); color: var(--em-text); font-size: 12.5px; font-family: inherit;
+    outline: none; margin: 0; height: auto;
+  }
+  #ebe-map-app .em-search-wrap .em-input { padding-left: 30px; }
+  #ebe-map-app .em-input:focus, #ebe-map-app .em-select:focus { border-color: var(--em-turkuaz); box-shadow: 0 0 0 2px rgba(0, 100, 130, 0.16); }
+  #ebe-map-app .em-filter-sec { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  #ebe-map-app .em-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; margin: 0; }
+  #ebe-map-app .em-field.em-span2 { grid-column: span 2; }
+  #ebe-map-app .em-field-lbl { display: flex; justify-content: space-between; color: var(--em-muted); font-weight: 600; font-family: var(--em-font-display); }
+  #ebe-map-app .em-year-pair { display: flex; align-items: center; gap: 6px; }
+  #ebe-map-app .em-mob-btn { display: none; }
+
+  /* Harita + Detay Paneli */
+  #ebe-map-app .em-main { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 14px; align-items: start; }
+  #ebe-map-app .em-map-card { overflow: hidden; display: flex; flex-direction: column; }
+  #ebe-map-app .em-map-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; padding: 9px 12px; border-bottom: 1px solid var(--em-border-soft); background: var(--em-surface);
+  }
+  #ebe-map-app .em-bar-grp { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+  #ebe-map-app .em-chk { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--em-text); cursor: pointer; margin: 0; padding: 3px 6px; border-radius: 6px; font-weight: 500; }
+  #ebe-map-app .em-chk input { accent-color: var(--em-turkuaz); margin: 0; cursor: pointer; }
+  #ebe-map-app .em-focus-bar {
+    display: flex; align-items: center; gap: 6px; padding: 7px 12px;
+    border-bottom: 1px solid var(--em-border-soft); overflow-x: auto; white-space: nowrap; font-size: 12px;
+  }
+  #ebe-map-app .em-focus-pill {
+    padding: 3px 10px; border-radius: 999px; border: 1px solid var(--em-border);
+    background: var(--em-surface); color: var(--em-text); font-size: 12px;
+    font-family: var(--em-font-display); cursor: pointer;
+  }
+  #ebe-map-app .em-focus-pill:hover { border-color: var(--em-turkuaz); }
+  #ebe-map-app .em-focus-pill.em-active { background: var(--em-turkuaz); border-color: var(--em-turkuaz); color: #FFFFFF; font-weight: 600; }
+
+  #ebe-map-app .em-stage {
+    position: relative; width: 100%; background: var(--em-sea); overflow: hidden;
+    aspect-ratio: 1000 / 470; min-height: 285px;
+  }
+  #ebe-map-app .em-svg { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; }
+  #ebe-map-app .em-prov { cursor: pointer; transition: fill-opacity 150ms ease, filter 150ms ease; }
+  #ebe-map-app .em-prov:hover { filter: brightness(1.09); }
+  #ebe-map-app .em-mgrp { cursor: pointer; }
+  #ebe-map-app .em-mgrp:hover .em-mc { stroke-width: 2.5px; }
+  #ebe-map-app .em-arc { fill: none; pointer-events: none; stroke-linecap: round; }
+  @keyframes emPulseRing { 0% { r: 10; opacity: 0.95; } 100% { r: 29; opacity: 0; } }
+  #ebe-map-app .em-pulse { animation: emPulseRing 2.6s cubic-bezier(0.2, 0.7, 0.4, 1) infinite; pointer-events: none; }
+
+  #ebe-map-app .em-tip {
+    position: absolute; z-index: 30; pointer-events: none; max-width: 270px;
+    padding: 9px 12px; border-radius: 9px; background: var(--em-card);
+    border: 1.5px solid var(--em-turkuaz); box-shadow: var(--em-shadow-lg);
+    font-size: 12px; color: var(--em-text);
+  }
+  #ebe-map-app .em-sel-badge {
+    position: absolute; bottom: 10px; left: 10px; z-index: 20;
+    display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px;
+    border-radius: 999px; background: var(--em-card); border: 1.5px solid var(--em-turkuaz);
+    box-shadow: var(--em-shadow); font-size: 12px; font-weight: 600;
+  }
+  #ebe-map-app .em-sel-x { border: 0; background: transparent; color: var(--em-muted); font-weight: 700; cursor: pointer; padding: 0 2px; font-size: 13px; }
+  #ebe-map-app .em-legend {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px 14px; padding: 9px 12px; border-top: 1px solid var(--em-border-soft);
+    background: var(--em-surface); font-size: 12px; color: var(--em-muted);
+  }
+  #ebe-map-app .em-leg-grp { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+  #ebe-map-app .em-leg-it { display: inline-flex; align-items: center; gap: 5px; }
+  #ebe-map-app .em-sw { width: 13px; height: 10px; border-radius: 3px; border: 1px solid var(--em-border); display: inline-block; }
+  #ebe-map-app .em-dot { width: 10px; height: 10px; border-radius: 999px; display: inline-block; }
+
+  /* Detay Paneli */
+  #ebe-map-app .em-detail { display: flex; flex-direction: column; overflow: hidden; max-height: 600px; }
+  #ebe-map-app .em-detail-hd { padding: 12px 14px; border-bottom: 1px solid var(--em-border-soft); background: var(--em-surface); flex-shrink: 0; }
+  #ebe-map-app .em-detail-bd { padding: 10px 12px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  #ebe-map-app .em-badge {
+    display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px;
+    font-size: 12px; font-weight: 600; line-height: 1.3; font-family: var(--em-font-display);
+  }
+  #ebe-map-app .em-b-turk { background: var(--em-turkuaz); color: #FFFFFF; }
+  #ebe-map-app .em-b-dok { background: var(--em-turkuaz-bg); color: var(--em-turkuaz); }
+  #ebe-map-app .em-b-yl { background: var(--em-sari-bg); color: var(--em-sari-text); }
+  #ebe-map-app .em-b-dual { background: linear-gradient(90deg, rgba(0,100,130,0.16), rgba(250,185,0,0.28)); color: var(--em-text); border: 1px solid rgba(0,100,130,0.3); }
+  #ebe-map-app .em-b-yr { background: var(--em-card); border: 1px solid var(--em-border); color: var(--em-muted); font-variant-numeric: tabular-nums; }
+  #ebe-map-app .em-sub-btn {
+    padding: 3px 8px; border-radius: 6px; font-size: 12px; font-family: var(--em-font-display);
+    border: 1px solid var(--em-border); background: var(--em-card); color: var(--em-text); cursor: pointer;
+  }
+  #ebe-map-app .em-sub-btn.em-active { background: var(--em-turkuaz); border-color: var(--em-turkuaz); color: #FFFFFF; font-weight: 600; }
+  #ebe-map-app .em-gcard {
+    padding: 9px 11px; border-radius: 8px; background: var(--em-surface);
+    border: 1px solid var(--em-border-soft); border-left: 3px solid var(--em-turkuaz);
+    display: flex; flex-direction: column; gap: 3px;
+  }
+  #ebe-map-app .em-gcard.em-gcard-yl { border-left-color: #FAB900; }
+  #ebe-map-app .em-gcard:hover { border-color: var(--em-turkuaz); }
+  #ebe-map-app .em-rank-btn {
+    width: 100%; text-align: left; padding: 7px 8px; border-radius: 8px;
+    border: 1px solid transparent; background: transparent; color: var(--em-text);
+    font-family: inherit; cursor: pointer; display: flex; flex-direction: column; gap: 4px;
+  }
+  #ebe-map-app .em-rank-btn:hover { background: var(--em-surface); border-color: var(--em-border-soft); }
+  #ebe-map-app .em-track { flex: 1; height: 7px; border-radius: 999px; background: var(--em-surface-hover); overflow: hidden; display: flex; }
+
+  /* Sekmeler, Tablo, Grafikler, Üniversiteler, Yöntem */
+  #ebe-map-app .em-tabs { overflow: hidden; }
+  #ebe-map-app .em-tab-bar {
+    display: flex; align-items: center; gap: 4px; padding: 0 12px;
+    border-bottom: 1px solid var(--em-border-soft); overflow-x: auto; white-space: nowrap; background: var(--em-surface);
+  }
+  #ebe-map-app .em-tab-btn {
+    padding: 10px 14px; border: 0; border-bottom: 3px solid transparent;
+    background: transparent; color: var(--em-muted); font-size: 13px; font-weight: 600;
+    font-family: var(--em-font-display); cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  }
+  #ebe-map-app .em-tab-btn:hover { color: var(--em-text); }
+  #ebe-map-app .em-tab-btn.em-active { color: var(--em-turkuaz); border-bottom-color: #FAB900; }
+  #ebe-map-app .em-tab-pane { padding: 14px; }
+  #ebe-map-app .em-tbl-wrap { overflow-x: auto; border: 1px solid var(--em-border-soft); border-radius: 8px; }
+  #ebe-map-app table.em-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; text-align: left; margin: 0; }
+  #ebe-map-app .em-tbl th {
+    background: #006482; color: #FFFFFF; font-family: var(--em-font-display);
+    font-weight: 600; padding: 9px 11px; border-bottom: 2px solid #FAB900; white-space: nowrap;
+  }
+  #ebe-map-app .em-tbl td { padding: 8px 11px; border-bottom: 1px solid var(--em-border-soft); vertical-align: top; color: var(--em-text); }
+  #ebe-map-app .em-tbl tbody tr { cursor: pointer; }
+  #ebe-map-app .em-tbl tbody tr:hover { background: var(--em-surface); }
+
+  #ebe-map-app .em-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  #ebe-map-app .em-cbox { background: var(--em-surface); border: 1px solid var(--em-border-soft); border-radius: 9px; padding: 13px; display: flex; flex-direction: column; gap: 9px; }
+  #ebe-map-app .em-cbar { width: 100%; text-align: left; padding: 5px 7px; border-radius: 7px; border: 1px solid transparent; background: transparent; color: var(--em-text); font-family: inherit; cursor: pointer; }
+  #ebe-map-app .em-cbar:hover { background: var(--em-card); border-color: var(--em-border-soft); }
+  #ebe-map-app .em-cbar.em-active { background: var(--em-card); border-color: var(--em-turkuaz); }
+
+  #ebe-map-app .em-ugrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  #ebe-map-app .em-ucard {
+    text-align: left; padding: 11px; border-radius: 9px; background: var(--em-surface);
+    border: 1px solid var(--em-border-soft); color: var(--em-text); font-family: inherit; cursor: pointer;
+    display: flex; flex-direction: column; gap: 5px;
+  }
+  #ebe-map-app .em-ucard:hover { background: var(--em-surface-hover); border-color: var(--em-turkuaz); }
+  #ebe-map-app .em-mstats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 12px; }
+  #ebe-map-app .em-mcols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  #ebe-map-app .em-mbox { padding: 13px 15px; border-radius: 9px; background: var(--em-surface); border: 1px solid var(--em-border-soft); }
+  #ebe-map-app .em-mbox ul { margin: 6px 0 0; padding-left: 18px; color: var(--em-muted); font-size: 12.5px; display: flex; flex-direction: column; gap: 5px; }
+  #ebe-map-app .em-mbox li b { color: var(--em-text); }
+
+  /* Kurumsal Alt Bilgi */
+  #ebe-map-app .em-footer {
+    background: var(--em-card); border: 1px solid var(--em-border-soft);
+    border-left: 4px solid #006482; border-radius: 10px;
+    padding: 12px 15px; font-size: 12px; color: var(--em-muted);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px;
+  }
+  #ebe-map-app .em-footer strong { color: var(--em-text); font-family: var(--em-font-display); }
+  #ebe-map-app .em-footer a { color: var(--em-turkuaz); font-weight: 700; text-decoration: none; border-bottom: 1.5px solid #FAB900; }
+
+  @media (max-width: 1024px) {
+    #ebe-map-app .em-main { grid-template-columns: 1fr; }
+    #ebe-map-app .em-detail { max-height: 450px; }
+    #ebe-map-app .em-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #ebe-map-app .em-charts, #ebe-map-app .em-mstats, #ebe-map-app .em-mcols { grid-template-columns: 1fr; }
+    #ebe-map-app .em-ugrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    #ebe-map-app { padding: 10px; }
+    #ebe-map-app .em-mob-btn { display: inline-flex; }
+    #ebe-map-app .em-filter-sec { display: none; grid-template-columns: 1fr; padding-top: 8px; border-top: 1px solid var(--em-border-soft); }
+    #ebe-map-app .em-filter-sec.em-open { display: grid; }
+    #ebe-map-app .em-field.em-span2 { grid-column: span 1; }
+    #ebe-map-app .em-ugrid { grid-template-columns: 1fr; }
+  }
+</style>
+
+<div id="ebe-map-app">
+  <div class="em-banner">
+    <div class="em-banner-left">
+      <div class="em-eyebrow">
+        <span class="em-pill-inst"><span class="em-pill-dot"></span>İNÖNÜ ÜNİVERSİTESİ · EĞİTİM BİLİMLERİ ENSTİTÜSÜ</span>
+        <span style="color:rgba(255,255,255,0.85);">YÖK Akademik · 30.12.2026</span>
+      </div>
+      <div class="em-banner-title">Akademisyen Mezun Haritası (2010–2026)</div>
+      <div class="em-banner-sub">Enstitümüz Doktora ve Tezli Yüksek Lisans mezunlarının Türkiye’deki üniversitelerde aktif akademik görev dağılımı</div>
+    </div>
+    <div class="em-banner-actions">
+      <button id="emBtnTheme" type="button" class="em-btn em-btn-hdr">Koyu Tema</button>
+      <button id="emBtnCsv" type="button" class="em-btn em-btn-hdr">CSV İndir</button>
+      <button id="emBtnReset" type="button" class="em-btn em-btn-accent em-hidden">Filtreleri Sıfırla</button>
+    </div>
+  </div>
+
+  <div class="em-kpis">
+    <div class="em-kpi">
+      <div class="em-kpi-top"><span>Görüntülenen Mezun</span><span id="emKpiRatio" class="em-chip">%100</span></div>
+      <div id="emKpiTotal" class="em-kpi-val">240</div>
+      <div id="emKpiSplit" class="em-kpi-sub"></div>
+    </div>
+    <div class="em-kpi em-kpi-gold">
+      <div class="em-kpi-top"><span>Üniversite Sayısı</span><span class="em-chip">Türkiye</span></div>
+      <div id="emKpiUnis" class="em-kpi-val">60</div>
+      <div id="emKpiTopUni" class="em-kpi-sub"></div>
+    </div>
+    <div class="em-kpi">
+      <div class="em-kpi-top"><span>İl ve Bölge Yayılımı</span><span id="emKpiRegs" class="em-chip">7 bölge</span></div>
+      <div class="em-kpi-val"><span id="emKpiProvs">51</span> <span style="font-size:13px;font-weight:500;color:var(--em-muted);">/ 81 il</span></div>
+      <div id="emKpiTopReg" class="em-kpi-sub"></div>
+    </div>
+    <div class="em-kpi em-kpi-gold">
+      <div class="em-kpi-top"><span>Öğretim Üyesi</span><span id="emKpiFacPct" class="em-chip">%75</span></div>
+      <div id="emKpiFac" class="em-kpi-val">179</div>
+      <div id="emKpiTitles" class="em-kpi-sub"></div>
+    </div>
+  </div>
+
+  <div class="em-card em-filters">
+    <div class="em-filter-row">
+      <div class="em-seg" role="group" aria-label="Düzey Filtresi">
+        <button data-lvl="ALL" type="button" class="em-seg-btn em-lvl em-active">Tümü (240)</button>
+        <button data-lvl="DOK" type="button" class="em-seg-btn em-lvl">Doktora (169)</button>
+        <button data-lvl="ONLY_YL" type="button" class="em-seg-btn em-lvl">Yalnız YL (71)</button>
+        <button data-lvl="ALL_YL" type="button" class="em-seg-btn em-lvl">Tüm Tezli YL (119)</button>
+      </div>
+      <div class="em-search-wrap">
+        <svg class="em-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="emSearch" type="search" class="em-input" placeholder="Mezun adı, üniversite, il, program veya bölüm ara..." />
+      </div>
+      <button id="emMobBtn" type="button" class="em-btn em-mob-btn">Filtreler <span id="emSecCnt" class="em-chip em-hidden">0</span></button>
+    </div>
+
+    <div id="emSecFilters" class="em-filter-sec">
+      <label class="em-field">
+        <span class="em-field-lbl">Mezun Olduğu Program</span>
+        <select id="emProg" class="em-select"></select>
+      </label>
+      <label class="em-field">
+        <span class="em-field-lbl">Akademik Unvan</span>
+        <select id="emTitle" class="em-select"></select>
+      </label>
+      <label class="em-field">
+        <span class="em-field-lbl">Coğrafi Bölge</span>
+        <select id="emReg" class="em-select"></select>
+      </label>
+      <div class="em-field em-span2">
+        <div class="em-field-lbl"><span>Mezuniyet Yılı Aralığı</span><span id="emYrTxt" style="color:var(--em-text);">2010 – 2026</span></div>
+        <div class="em-year-pair">
+          <select id="emYrMin" class="em-select" aria-label="Başlangıç Yılı"></select>
+          <span style="color:var(--em-muted);">—</span>
+          <select id="emYrMax" class="em-select" aria-label="Bitiş Yılı"></select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="em-main">
+    <div class="em-card em-map-card">
+      <div class="em-map-bar">
+        <div class="em-bar-grp">
+          <div class="em-seg">
+            <button data-mode="province" type="button" class="em-seg-btn em-mode em-active">İl Haritası</button>
+            <button data-mode="university" type="button" class="em-seg-btn em-mode">Üniversite Noktaları</button>
+          </div>
+          <label class="em-chk"><input id="emFlows" type="checkbox" checked /><span>Malatya akışı</span></label>
+          <label class="em-chk"><input id="emLabels" type="checkbox" checked /><span>Etiketler</span></label>
+        </div>
+        <div class="em-bar-grp">
+          <button id="emZIn" type="button" class="em-btn em-btn-icon" title="Yakınlaştır">+</button>
+          <button id="emZOut" type="button" class="em-btn em-btn-icon" title="Uzaklaştır">−</button>
+          <button id="emZRst" type="button" class="em-btn" title="Sıfırla">Sıfırla</button>
+        </div>
+      </div>
+
+      <div class="em-focus-bar">
+        <span style="color:var(--em-muted);font-weight:600;">Bölge Odağı:</span>
+        <button data-foc="ALL" type="button" class="em-focus-pill em-active">Tüm Türkiye</button>
+        <button data-foc="EAST" type="button" class="em-focus-pill">Malatya &amp; Doğu</button>
+        <button data-foc="SEAST" type="button" class="em-focus-pill">Güneydoğu</button>
+        <button data-foc="CENTRAL" type="button" class="em-focus-pill">İç Anadolu</button>
+        <button data-foc="BLACKSEA" type="button" class="em-focus-pill">Karadeniz</button>
+        <button data-foc="WEST" type="button" class="em-focus-pill">Marmara &amp; Batı</button>
+      </div>
+
+      <div id="emStage" class="em-stage">
+        <svg id="emSvg" viewBox="0 0 1000 460" class="em-svg" role="img" aria-label="İnönü Üniversitesi EBE Mezun Haritası">
+          <defs id="emDefs"></defs>
+          <g id="emVp">
+            <g style="pointer-events:none;user-select:none;" opacity="0.52">
+              <text x="480" y="20" text-anchor="middle" font-size="12" letter-spacing="4" font-weight="600" fill="var(--em-muted)">KARADENİZ</text>
+              <text x="155" y="128" text-anchor="middle" font-size="12" letter-spacing="1.5" font-weight="600" fill="var(--em-muted)">MARMARA</text>
+              <text x="38" y="308" text-anchor="middle" font-size="12" letter-spacing="3" font-weight="600" fill="var(--em-muted)" transform="rotate(-76 38 308)">EGE DENİZİ</text>
+              <text x="355" y="446" text-anchor="middle" font-size="12" letter-spacing="5" font-weight="600" fill="var(--em-muted)">AKDENİZ</text>
+            </g>
+            <g id="emLProvs"></g>
+            <g id="emLCoast" style="pointer-events:none;"></g>
+            <g id="emLLakes" style="pointer-events:none;"></g>
+            <g id="emLFlows" style="pointer-events:none;"></g>
+            <g id="emLOrigin" style="pointer-events:none;"></g>
+            <g id="emLMarks"></g>
+            <g id="emLLabels" style="pointer-events:none;user-select:none;"></g>
+          </g>
+        </svg>
+        <div id="emTip" class="em-tip em-hidden"></div>
+        <div id="emSelBadge" class="em-sel-badge em-hidden">
+          <span class="em-dot" style="background:var(--em-turkuaz);"></span>
+          <span id="emSelTxt"></span>
+          <button id="emSelClr" type="button" class="em-sel-x" title="Seçimi Kaldır">✕</button>
+        </div>
+      </div>
+
+      <div class="em-legend">
+        <div class="em-leg-grp">
+          <strong style="color:var(--em-text);">Yoğunluk:</strong>
+          <span class="em-leg-it"><span class="em-sw" style="background:var(--em-land);"></span>0</span>
+          <span class="em-leg-it"><span class="em-sw" style="background:var(--em-turkuaz);opacity:0.24;"></span>1–2</span>
+          <span class="em-leg-it"><span class="em-sw" style="background:var(--em-turkuaz);opacity:0.48;"></span>3–5</span>
+          <span class="em-leg-it"><span class="em-sw" style="background:var(--em-turkuaz);opacity:0.72;"></span>6–15</span>
+          <span class="em-leg-it"><span class="em-sw" style="background:var(--em-turkuaz);opacity:0.94;"></span>16+</span>
+        </div>
+        <div class="em-leg-grp">
+          <span class="em-leg-it"><span class="em-dot" style="background:#FAB900;border:1.5px solid #006482;"></span>Merkez: Malatya (İnönü Ü.)</span>
+          <span class="em-leg-it"><span class="em-dot" style="background:var(--em-turkuaz);"></span>Doktora ağırlıklı</span>
+          <span class="em-leg-it"><span class="em-dot" style="background:#FAB900;"></span>Yalnız YL ağırlıklı</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="emDetail" class="em-card em-detail"></div>
+  </div>
+
+  <div class="em-card em-tabs">
+    <div class="em-tab-bar">
+      <button data-tab="directory" type="button" class="em-tab-btn em-active">Mezun Dizini <span id="emTabDir" class="em-chip">240</span></button>
+      <button data-tab="charts" type="button" class="em-tab-btn">Dağılım Grafikleri</button>
+      <button data-tab="universities" type="button" class="em-tab-btn">Üniversite Sıralaması <span id="emTabUni" class="em-chip">60</span></button>
+      <button data-tab="method" type="button" class="em-tab-btn">Yöntem ve Kapsam</button>
+    </div>
+
+    <div id="emPane-directory" class="em-tab-pane">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;font-size:12px;color:var(--em-muted);">
+        <span id="emDirStatus"></span>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span>Sırala:</span>
+          <select id="emDirSort" class="em-select" style="width:auto;padding:4px 8px;">
+            <option value="year_desc">Mezuniyet Yılı (Yeni → Eski)</option>
+            <option value="year_asc">Mezuniyet Yılı (Eski → Yeni)</option>
+            <option value="name_asc">Ad Soyad (A → Z)</option>
+            <option value="uni_asc">Üniversite (A → Z)</option>
+            <option value="title_rank">Akademik Unvan (Prof. → Arş. Gör.)</option>
+          </select>
+        </div>
+      </div>
+      <div class="em-tbl-wrap">
+        <table class="em-tbl">
+          <thead>
+            <tr>
+              <th>Mezun</th><th>Derece</th><th>Unvan</th><th>Mezun Olduğu Program</th>
+              <th style="text-align:center;">Yıl</th><th>Üniversite / İl</th><th>Birim / Bölüm</th>
+            </tr>
+          </thead>
+          <tbody id="emDirBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="emPane-charts" class="em-tab-pane em-hidden">
+      <p style="margin:0 0 10px;font-size:12.5px;color:var(--em-muted);">Tüm grafikler seçili filtrelere göre anlık güncellenir. Bir unvana, bölgeye, programa veya yıla tıklayarak filtre uygulayabilirsiniz.</p>
+      <div class="em-charts">
+        <div class="em-cbox">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong style="font-size:13.5px;font-family:var(--em-font-display);">Akademik Unvan Dağılımı</strong>
+            <span style="font-size:12px;color:var(--em-muted);display:inline-flex;gap:8px;">
+              <span class="em-leg-it"><span class="em-sw" style="background:var(--em-turkuaz);border:0;"></span>Doktora</span>
+              <span class="em-leg-it"><span class="em-sw" style="background:#FAB900;border:0;"></span>Yalnız YL</span>
+            </span>
+          </div>
+          <div id="emCTitles"></div>
+        </div>
+        <div class="em-cbox">
+          <div style="display:flex;justify-content:space-between;align-items:center;"><strong style="font-size:13.5px;font-family:var(--em-font-display);">Coğrafi Bölge Dağılımı</strong><span style="font-size:12px;color:var(--em-muted);">7 Bölge</span></div>
+          <div id="emCRegs"></div>
+        </div>
+        <div class="em-cbox">
+          <div style="display:flex;justify-content:space-between;align-items:center;"><strong style="font-size:13.5px;font-family:var(--em-font-display);">Program Dağılımı</strong><span style="font-size:12px;color:var(--em-muted);">13 Program</span></div>
+          <div id="emCProgs"></div>
+        </div>
+        <div class="em-cbox">
+          <div style="display:flex;justify-content:space-between;align-items:center;"><strong style="font-size:13.5px;font-family:var(--em-font-display);">Mezuniyet Yılı Dağılımı (2010–2026)</strong><span style="font-size:12px;color:var(--em-muted);">Yıla tıklayın</span></div>
+          <div id="emCYears" style="width:100%;overflow-x:auto;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="emPane-universities" class="em-tab-pane em-hidden">
+      <p style="margin:0 0 10px;font-size:12.5px;color:var(--em-muted);">Bir üniversiteye tıklayarak haritada konumuna odaklanabilir ve ilgili mezun listesini sağ panelde inceleyebilirsiniz.</p>
+      <div id="emUGrid" class="em-ugrid"></div>
+    </div>
+
+    <div id="emPane-method" class="em-tab-pane em-hidden">
+      <div class="em-mstats">
+        <div class="em-mbox" style="border-top:3px solid #006482;"><div style="font-size:12px;color:var(--em-muted);font-weight:600;">Doktora Doğrulama Oranı</div><div style="font-size:20px;font-weight:700;margin-top:3px;font-family:var(--em-font-display);">169 / 325 <span style="font-size:13.5px;color:var(--em-turkuaz);">(%52,0)</span></div><div style="font-size:12px;color:var(--em-muted);margin-top:2px;">48’i Tezli YL’yi de EBE’de tamamladı</div></div>
+        <div class="em-mbox" style="border-top:3px solid #FAB900;"><div style="font-size:12px;color:var(--em-muted);font-weight:600;">Tezli YL Doğrulama Oranı</div><div style="font-size:20px;font-weight:700;margin-top:3px;font-family:var(--em-font-display);">119 / 765 <span style="font-size:13.5px;color:var(--em-sari-text);">(%15,6)</span></div><div style="font-size:12px;color:var(--em-muted);margin-top:2px;">71 Yalnız YL + 48 YL &amp; Doktora</div></div>
+        <div class="em-mbox" style="border-top:3px solid #006482;"><div style="font-size:12px;color:var(--em-muted);font-weight:600;">Toplam Akademisyen (Tekrarsız)</div><div style="font-size:20px;font-weight:700;margin-top:3px;font-family:var(--em-font-display);">240 kişi <span style="font-size:13.5px;color:var(--em-turkuaz);">· 60 üniversite</span></div><div style="font-size:12px;color:var(--em-muted);margin-top:2px;">Tezsiz YL (1.201 kayıt) taranmamıştır</div></div>
+      </div>
+      <div class="em-mcols">
+        <div class="em-mbox">
+          <strong style="font-size:13.5px;font-family:var(--em-font-display);">Veri Kaynağı ve Doğrulama İlkesi</strong>
+          <ul>
+            <li><b>Kaynak:</b> İnönü Üniversitesi Eğitim Bilimleri Enstitüsü mezun kayıtları ve YÖK Akademik açık veri tabanı (30.12.2026 itibarıyla).</li>
+            <li><b>Doğrulama:</b> Ad-soyad eşleşmesi ve öğrenim kaydı doğrulanan <b>240 tekil</b> akademisyen (169 Doktora, 71 Yalnız Tezli YL) haritada sergilenmektedir.</li>
+            <li><b>Çift Derece (YL + Dr. EBE):</b> Hem Tezli Yüksek Lisans hem de Doktora derecesini EBE’de tamamlayan <b>48 mezunumuz</b> tekrarsız toplamda Doktora grubunda bir kez sayılmakta, ayrıca <i>“Tüm Tezli YL (119)”</i> filtresiyle de görüntülenebilmektedir.</li>
+          </ul>
+        </div>
+        <div class="em-mbox">
+          <strong style="font-size:13.5px;font-family:var(--em-font-display);">Kapsam ve Güncelleme</strong>
+          <ul>
+            <li>Bu harita yalnızca Türkiye’deki yükseköğretim kurumlarında <b>YÖK Akademik</b> üzerinde aktif görünen akademisyenleri kapsar; Millî Eğitim Bakanlığı’nda, özel sektörde veya yurt dışında görev yapan ya da profili güncel olmayan mezunlarımızı içermez.</li>
+            <li>Tezsiz Yüksek Lisans mezunları (1.201 kayıt) bu çalışmanın kapsamı dışında tutulmuştur.</li>
+            <li>Bilgilerinin güncellenmesini, eklenmesini veya listeden çıkarılmasını isteyen mezunlarımız <a href="mailto:egtbilens@inonu.edu.tr" style="color:var(--em-turkuaz);font-weight:700;">egtbilens@inonu.edu.tr</a> adresinden Enstitümüzle iletişime geçebilir.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="em-footer">
+    <div>
+      <strong>İnönü Üniversitesi Eğitim Bilimleri Enstitüsü · Mezun Haritası</strong><br />
+      Kaynak: Enstitü mezun kayıtları ve YÖK Akademik açık verileri (30.12.2026). Yalnızca YÖK Akademik’te aktif görünen doğrulanmış akademisyenleri kapsar.
+    </div>
+    <div>
+      Bilgilerinin güncellenmesini, eklenmesini veya listeden çıkarılmasını isteyen mezunlarımız
+      <a href="mailto:egtbilens@inonu.edu.tr">egtbilens@inonu.edu.tr</a> adresinden Enstitümüzle iletişime geçebilir.
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  const root = document.getElementById("ebe-map-app");
+  if (!root || root.dataset.emInit === "1") return;
+  root.dataset.emInit = "1";
+  const $ = (id) => document.getElementById(id);
+
+  const MAP_DATA = {"thraceOutline":"M51.4,119.0L61.6,105.2L68.9,88.4L77.6,74.0L76.1,59.6L66.4,56.5L71.3,47.1L89.3,41.5L110.1,35.9L129.6,39.0L148.0,40.9L146.1,49.0L150.9,62.7L163.6,72.1L179.6,80.2L196.1,87.1L200.5,87.8L198.1,95.9L194.2,102.1L181.5,103.4L169.9,100.9L157.3,97.7L139.3,101.5L122.8,104.0L113.5,117.8L103.3,126.5L92.2,131.5L82.0,139.0L69.8,150.9L58.7,161.5L62.1,149.6L73.7,136.5L87.3,127.1L79.5,123.4L63.0,125.2Z","anatoliaOutline":"M201.9,88.4L224.8,90.9L256.3,89.6L277.2,95.9L298.1,96.5L312.7,84.0L330.7,73.4L348.1,63.4L359.8,55.2L388.5,46.5L426.3,40.9L459.9,42.7L483.7,33.4L496.3,38.4L492.4,48.4L505.0,55.2L533.7,56.5L543.9,72.1L551.7,84.0L568.2,82.1L577.9,77.7L587.6,88.4L597.8,94.0L608.0,100.2L617.2,93.4L626.5,102.7L651.2,107.1L671.6,101.5L701.3,97.7L715.8,101.5L734.8,106.5L754.7,100.2L774.1,90.9L798.4,77.7L804.7,69.6L822.7,71.5L842.1,75.3L862.5,67.8L882.4,73.4L898.0,78.4L898.5,94.6L906.7,113.4L903.3,133.4L907.2,157.1L931.0,161.5L949.0,167.1L963.1,185.9L943.1,200.9L938.3,222.1L941.2,257.1L945.1,288.4L953.8,308.4L962.1,342.1L939.3,349.6L919.8,342.1L903.3,335.9L870.3,333.4L844.1,345.9L835.8,332.7L811.0,341.5L788.7,347.8L759.5,346.5L731.9,361.5L705.1,365.9L678.4,370.2L649.3,359.6L632.3,363.4L610.4,373.4L588.6,374.6L567.7,364.0L563.3,398.4L547.8,413.4L540.5,426.5L531.3,420.9L532.7,409.6L528.8,389.0L543.4,377.7L541.0,359.6L529.3,365.9L513.8,375.9L503.6,380.3L487.5,369.6L468.6,365.3L450.1,380.3L433.1,398.4L409.8,407.1L379.7,413.4L355.4,398.4L340.4,380.9L311.2,366.5L278.2,359.6L270.9,377.1L263.1,401.5L251.0,395.9L226.2,402.1L210.2,398.4L200.5,375.9L177.2,365.3L159.7,361.5L116.5,372.1L155.3,353.4L162.1,349.6L118.9,350.2L127.1,337.1L110.1,329.6L111.6,311.5L110.6,298.4L89.7,277.8L61.6,269.6L74.2,249.0L85.9,263.4L103.8,262.8L88.3,247.1L96.1,235.9L90.7,223.4L82.5,207.1L98.0,190.9L73.7,194.6L52.8,197.1L58.2,174.0L59.6,164.0L69.8,155.3L82.9,143.4L102.9,138.4L115.0,139.6L135.9,140.9L140.3,132.8L149.0,139.6L163.6,140.9L189.3,140.9L201.9,137.8L187.4,129.6L208.3,123.4L239.8,117.8L214.6,115.3L202.4,107.8L196.1,102.7L197.6,95.9Z","lakes":{"Van Gölü":"M843.1,258.4L853.3,242.8L869.3,232.1L887.3,228.4L895.5,232.1L887.3,244.6L889.7,257.1L883.9,268.4L867.9,270.9L850.9,265.9Z","Tuz Gölü":"M401.1,224.6L409.8,220.9L415.7,232.1L419.5,247.1L411.8,255.9L401.6,249.6L398.2,235.9Z","Beyşehir Gölü":"M310.7,297.1L319.5,297.1L325.3,307.1L317.5,311.5L310.7,305.9Z","Eğirdir Gölü":"M283.5,275.9L289.4,278.4L288.4,294.6L284.5,298.4L282.1,287.1Z"},"thraceProvs":{"Çanakkale":"M162.2,195.2L265.7,460.0L0.0,460.0L0.0,154.3L97.2,121.5Z","Edirne":"M89.7,76.4L92.1,113.1L97.1,120.9L97.2,121.5L0.0,154.3L0.0,74.8L0.0,0.0L87.0,0.0L94.0,72.4Z","İstanbul":"M157.5,64.9L217.4,0.0L232.7,0.0L1000.0,0.0L1000.0,460.0L265.7,460.0L162.2,195.2L158.9,134.5L157.5,130.1Z","Kırklareli":"M94.0,72.4L87.0,0.0L113.8,0.0L217.4,0.0L157.5,64.9L123.8,75.6L123.4,75.3Z","Tekirdağ":"M123.8,75.6L157.5,64.9L157.5,130.1L158.9,134.5L162.2,195.2L97.2,121.5L97.1,120.9L92.1,113.1L89.7,76.4L94.0,72.4L123.4,75.3Z"},"anatoliaProvs":{"Adana":"M500.7,303.5L523.3,298.0L531.2,261.7L564.8,266.6L540.6,304.7L545.2,310.2L539.0,333.5L524.4,346.9L524.5,348.0L529.8,356.9L528.2,384.9L486.5,420.9L490.7,372.1L478.2,337.6L495.6,323.0L499.4,305.8Z","Adıyaman":"M634.7,323.0L624.2,328.7L616.3,328.7L605.0,323.3L599.1,300.4L610.4,288.6L634.0,296.1L647.9,286.2L652.6,286.5L658.0,282.7L692.2,284.6L692.3,285.0L669.6,319.6L663.6,319.9L656.4,324.6Z","Afyonkarahisar":"M281.9,208.7L334.2,226.1L337.2,229.4L337.9,231.8L308.8,254.4L306.4,267.3L275.5,281.0L274.6,280.5L260.8,289.2L238.4,293.8L235.4,265.4L250.1,251.9L246.2,228.2L273.4,210.2L279.2,210.1Z","Ağrı":"M914.4,176.1L919.5,181.8L933.1,180.7L977.2,227.6L932.1,222.7L912.1,206.3L890.5,203.5L876.7,236.1L875.2,236.9L854.1,225.6L845.0,194.6L851.6,188.4L856.6,168.0L880.2,156.3L887.2,159.2L894.0,171.7Z","Amasya":"M528.3,100.1L528.7,100.0L531.8,97.9L557.3,102.6L571.2,117.2L569.7,121.4L547.8,134.9L540.1,133.1L508.6,146.6L507.2,136.9L496.3,121.5L508.0,94.4Z","Ankara":"M409.7,248.4L390.6,227.2L351.2,243.9L337.9,231.8L337.2,229.4L334.2,226.1L327.4,170.2L325.6,168.5L320.3,153.7L321.3,150.8L337.8,135.9L370.4,132.9L372.8,129.8L400.4,131.7L415.5,150.4L399.5,164.7L394.6,195.6L398.4,199.5L402.9,199.6L428.9,220.4L432.5,235.3Z","Antalya":"M294.4,337.5L297.2,332.5L321.5,320.8L339.0,357.1L358.7,359.3L373.7,386.4L345.3,460.0L296.5,460.0L172.5,460.0L229.5,361.0L229.0,357.3L250.3,340.8L265.3,347.0Z","Artvin":"M753.6,35.7L737.8,0.0L830.1,0.0L830.9,16.2L851.5,82.4L840.1,113.8L832.4,111.3L831.7,111.3L798.0,134.2L784.9,117.8L794.9,98.4Z","Aydın":"M145.9,322.9L133.3,320.0L18.8,364.4L91.9,290.3L117.0,283.5L122.3,287.4L150.2,288.0L163.4,272.8L166.5,272.5L181.9,298.9L178.2,317.9L153.2,318.2Z","Balıkesir":"M170.5,177.6L188.8,198.9L182.8,214.3L162.0,222.0L144.8,206.4L124.6,205.4L122.3,208.0L79.6,211.1L87.6,175.5L91.7,171.1L104.1,171.9L124.6,148.2L114.0,39.6L153.2,93.3L165.8,125.9L154.1,167.6L161.9,175.7Z","Bilecik":"M231.9,174.9L224.4,170.2L238.7,136.4L249.6,135.6L262.4,149.5L272.8,154.4L252.5,185.8L236.5,181.0Z","Bingöl":"M744.7,262.9L741.2,259.9L737.2,231.2L732.4,226.5L735.6,200.0L767.5,193.1L771.5,197.3L778.6,199.2L780.6,201.7L792.4,229.4L779.6,255.0L768.4,253.8Z","Bitlis":"M862.3,261.9L855.1,274.0L841.1,276.8L833.8,281.0L817.2,276.3L812.0,260.9L825.2,242.1L825.3,241.5L854.1,225.6L875.2,236.9L869.8,256.6Z","Bolu":"M317.5,103.0L334.0,101.5L340.4,94.8L346.9,91.9L371.8,112.1L372.8,129.8L370.4,132.9L337.8,135.9L321.3,150.8L320.3,153.7L279.8,153.7L284.1,119.4L307.9,125.4L313.3,108.2Z","Burdur":"M238.4,293.8L260.8,289.2L266.4,317.2L279.7,317.9L297.2,332.5L294.4,337.5L265.3,347.0L250.3,340.8L229.0,357.3L215.4,347.3L229.5,303.2L230.8,302.9Z","Bursa":"M207.2,139.8L226.0,129.0L238.7,136.4L224.4,170.2L215.7,169.7L197.2,195.9L188.8,198.9L170.5,177.6L161.9,175.7L154.1,167.6L165.8,125.9L184.7,141.2L206.5,139.5Z","Çanakkale":"M114.0,39.6L124.6,148.2L104.1,171.9L91.7,171.1L87.6,175.5L79.6,211.1L63.9,225.9L0.0,232.5L0.0,164.5L0.0,0.0L41.3,0.0L94.6,0.0Z","Çankırı":"M441.1,151.9L432.2,151.1L428.9,151.8L415.5,150.4L400.4,131.7L372.8,129.8L371.8,112.1L380.8,103.3L404.8,90.3L416.9,101.7L423.1,102.7L437.8,100.0L457.1,132.6Z","Çorum":"M496.0,156.7L453.6,170.4L441.1,151.9L457.1,132.6L437.8,100.0L452.0,85.2L461.9,83.2L475.4,88.0L492.7,81.6L508.0,94.4L496.3,121.5L507.2,136.9L508.6,146.6L508.1,148.1L497.0,154.9Z","Denizli":"M238.4,293.8L230.8,302.9L229.5,303.2L215.4,347.3L201.4,344.7L188.0,331.2L186.4,326.2L178.2,317.9L181.9,298.9L166.5,272.5L178.2,261.7L193.0,257.9L203.4,265.5L219.7,261.8L235.4,265.4Z","Diyarbakır":"M744.7,262.9L768.4,253.8L779.6,255.0L782.8,257.8L785.0,282.3L769.2,293.8L772.7,313.9L754.6,319.1L742.2,312.7L722.1,313.3L717.6,309.5L715.2,302.1L692.3,285.0L692.2,284.6L693.9,271.4L710.7,256.0L741.2,259.9Z","Elazığ":"M646.4,239.9L645.9,230.7L660.4,215.8L660.8,215.7L684.4,228.3L690.3,228.6L705.0,237.2L719.4,225.7L732.4,226.5L737.2,231.2L741.2,259.9L710.7,256.0L693.9,271.4L681.3,259.1L660.3,256.1Z","Erzincan":"M698.0,163.8L721.3,170.5L728.8,164.1L740.0,165.4L763.8,174.7L767.5,193.1L735.6,200.0L720.0,193.5L709.8,199.3L686.2,189.9L660.8,215.7L660.4,215.8L640.7,179.9L654.8,159.5L665.8,159.0L684.6,170.9Z","Erzurum":"M768.6,117.7L784.9,117.7L798.0,134.2L831.7,111.3L832.4,111.3L840.1,113.8L844.3,118.2L836.6,149.1L856.6,168.0L851.6,188.4L845.0,194.6L833.0,195.2L819.6,213.8L780.6,201.7L778.6,199.2L771.5,197.3L767.5,193.1L763.8,174.7L770.1,161.3L754.6,128.2L757.7,123.8Z","Eskişehir":"M327.4,170.2L334.2,226.1L281.9,208.7L279.2,210.1L273.4,210.2L252.5,185.8L272.8,154.4L278.2,154.6L279.8,153.7L320.3,153.7L325.6,168.5Z","Gaziantep":"M560.3,344.6L573.0,331.5L587.3,334.9L605.0,323.3L616.3,328.7L624.2,328.7L658.4,403.6L668.2,450.6L610.4,361.0L591.5,356.4L587.7,354.1L567.6,370.2L566.6,369.7L559.6,360.2Z","Giresun":"M684.3,126.9L684.3,127.9L665.8,159.0L654.8,159.5L640.6,137.1L642.4,128.4L636.6,118.4L657.7,0.0L667.7,0.0L669.0,22.4L686.6,124.0Z","Gümüşhane":"M684.3,126.9L686.6,124.0L708.5,118.5L720.4,122.6L726.3,130.8L724.1,137.3L728.8,164.1L721.3,170.5L698.0,163.8L684.6,170.9L665.8,159.0L684.3,127.9Z","Hakkari":"M1000.0,460.0L886.6,460.0L901.0,390.1L892.5,297.8L897.8,292.1L926.5,302.6L1000.0,274.0L1000.0,282.2Z","Hatay":"M567.6,370.2L603.6,435.2L612.2,453.2L616.4,460.0L478.7,460.0L483.4,426.9L486.5,420.9L528.2,384.9L529.8,356.9L559.6,360.2L566.6,369.7Z","Isparta":"M327.4,308.8L321.5,320.8L297.2,332.5L279.7,317.9L266.4,317.2L260.8,289.2L274.6,280.5L275.5,281.0L306.4,267.3L329.4,302.9L328.3,307.9Z","Mersin":"M490.7,372.1L486.5,420.9L483.4,426.9L478.7,460.0L438.0,460.0L345.3,460.0L373.7,386.4L393.0,378.8L398.8,357.9L406.7,354.9L431.2,366.4L443.2,362.6L449.9,340.9L453.3,338.0L478.2,337.6Z","İstanbul":"M153.2,93.3L114.0,39.6L94.6,0.0L180.9,0.0L246.8,0.0L236.0,101.7L222.6,113.4L219.1,111.6L198.4,112.6Z","İzmir":"M122.3,232.9L100.7,244.6L122.3,268.9L139.1,255.3L163.4,272.8L150.2,288.0L122.3,287.4L117.0,283.5L91.9,290.3L18.8,364.4L0.0,378.2L0.0,232.5L63.9,225.9L79.6,211.1L122.3,208.0Z","Kars":"M887.2,159.2L880.2,156.3L856.6,168.0L836.6,149.1L844.3,118.2L857.1,118.9L874.6,108.5L899.7,110.5L978.9,85.1L953.4,116.6L932.7,134.5Z","Kastamonu":"M423.1,102.7L416.9,101.7L404.8,90.3L403.3,81.2L385.3,67.8L380.3,0.0L398.2,0.0L453.4,0.0L454.9,30.8L464.3,49.8L461.9,83.2L452.0,85.2L437.8,100.0Z","Kayseri":"M530.4,204.4L563.7,226.4L569.0,227.5L575.6,254.0L568.1,265.6L564.8,266.6L531.2,261.7L523.3,298.0L500.7,303.5L487.6,271.8L493.7,261.0L489.8,240.1L493.9,226.7L516.7,223.0Z","Kırşehir":"M428.9,220.4L402.9,199.6L418.5,190.9L454.7,190.9L455.6,192.4L470.5,203.6L449.0,241.6L432.5,235.3Z","Kocaeli":"M263.7,0.0L273.9,32.6L278.6,58.1L276.4,93.6L251.3,111.5L251.8,130.7L249.6,135.6L238.7,136.4L226.0,129.0L222.6,113.4L236.0,101.7L246.8,0.0Z","Konya":"M406.2,317.2L387.9,314.8L378.0,322.9L376.6,338.5L358.7,359.3L339.0,357.1L321.5,320.8L327.4,308.8L328.3,307.9L329.4,302.9L306.4,267.3L308.8,254.4L337.9,231.8L351.2,243.9L390.6,227.2L409.7,248.4L406.3,266.6L420.0,275.9L432.5,291.7L443.6,293.6L446.6,298.2L453.3,338.0L449.9,340.9L416.2,330.4Z","Kütahya":"M197.2,195.9L215.7,169.7L224.4,170.2L231.9,174.9L236.5,181.0L252.5,185.8L273.4,210.2L246.2,228.2L231.5,223.8L224.5,228.2L198.5,234.7L182.8,214.3L188.8,198.9Z","Malatya":"M610.4,288.6L613.1,269.1L599.6,256.2L619.3,225.0L645.9,230.7L646.4,239.9L660.3,256.1L681.3,259.1L693.9,271.4L692.2,284.6L658.0,282.7L652.6,286.5L647.9,286.2L634.0,296.1Z","Manisa":"M122.3,208.0L124.6,205.4L144.8,206.4L162.0,222.0L182.8,214.3L198.5,234.7L193.0,257.9L178.2,261.7L166.5,272.5L163.4,272.8L139.1,255.3L122.3,268.9L100.7,244.6L122.3,232.9Z","Kahramanmaraş":"M605.0,323.3L587.3,334.9L573.0,331.5L561.0,312.8L545.2,310.2L540.6,304.7L564.8,266.6L568.1,265.6L575.6,254.0L599.6,256.2L613.1,269.1L610.4,288.6L599.1,300.4Z","Mardin":"M782.5,460.0L740.4,460.0L740.2,453.0L722.1,313.3L742.2,312.7L754.6,319.1L772.7,313.9L779.7,317.7L805.1,309.9L813.1,315.9L826.8,460.0Z","Muğla":"M145.9,322.9L153.2,318.2L178.2,317.9L186.4,326.2L188.0,331.2L201.4,344.7L215.4,347.3L229.0,357.3L229.5,361.0L172.5,460.0L139.0,460.0L123.7,460.0L0.0,460.0L0.0,378.2L18.8,364.4L133.3,320.0Z","Muş":"M779.6,255.0L792.4,229.4L780.6,201.7L819.6,213.8L833.0,195.2L845.0,194.6L854.1,225.6L825.3,241.5L825.2,242.1L812.0,260.9L782.8,257.8Z","Nevşehir":"M461.7,270.8L450.6,247.3L450.0,243.2L449.0,241.6L470.5,203.6L475.3,204.1L493.9,226.7L489.8,240.1L493.7,261.0L487.6,271.8Z","Niğde":"M478.2,337.6L453.3,338.0L446.6,298.2L443.6,293.6L461.7,270.8L487.6,271.8L500.7,303.5L499.4,305.8L495.6,323.0Z","Ordu":"M604.1,125.3L577.0,114.8L605.5,72.7L622.4,0.0L657.7,0.0L636.6,118.4L642.4,128.4L640.6,137.1L610.0,145.3Z","Rize":"M768.6,117.8L757.7,123.8L734.8,88.1L732.1,0.0L737.8,0.0L753.6,35.7L794.9,98.4L784.9,117.8Z","Sakarya":"M262.4,149.5L249.6,135.6L251.8,130.7L251.3,111.5L276.4,93.6L280.7,105.3L281.8,115.5L284.1,119.4L279.8,153.7L278.2,154.6L272.8,154.4Z","Samsun":"M577.0,114.8L571.2,117.2L557.3,102.6L531.8,97.9L528.7,100.0L528.3,100.1L508.0,94.4L492.7,81.6L501.0,61.4L542.2,36.5L571.3,0.0L589.8,0.0L622.4,0.0L605.5,72.7Z","Siirt":"M803.9,294.9L817.2,276.3L833.8,281.0L841.1,276.8L855.1,274.0L866.2,301.1L863.2,304.2L837.1,306.0L833.1,309.9L813.1,315.9L805.1,309.9Z","Sinop":"M475.4,88.0L461.9,83.2L464.3,49.8L454.9,30.8L453.4,0.0L467.8,0.0L571.3,0.0L542.2,36.5L501.0,61.4L492.7,81.6Z","Sivas":"M563.7,226.4L530.4,204.4L529.9,198.6L541.7,177.1L553.7,172.5L557.7,172.9L582.6,156.7L601.6,159.3L610.0,145.3L640.6,137.1L654.8,159.5L640.7,179.9L660.4,215.8L645.9,230.7L619.3,225.0L599.6,256.2L575.6,254.0L569.0,227.5Z","Tokat":"M508.6,146.6L540.1,133.1L547.8,134.9L569.7,121.4L571.2,117.2L577.0,114.8L604.1,125.3L610.0,145.3L601.6,159.3L582.6,156.7L557.7,172.9L553.7,172.5L541.7,177.1L508.1,148.1Z","Trabzon":"M686.6,124.0L669.0,22.4L667.7,0.0L689.5,0.0L732.1,0.0L734.8,88.1L757.7,123.8L754.6,128.2L750.9,129.2L726.3,130.8L720.4,122.6L708.5,118.5Z","Tunceli":"M735.6,200.0L732.4,226.5L719.4,225.7L705.0,237.2L690.3,228.6L684.4,228.3L660.8,215.7L686.2,189.9L709.8,199.3L720.0,193.5Z","Şanlıurfa":"M624.2,328.7L634.7,323.0L656.4,324.6L663.6,319.9L669.6,319.6L692.3,285.0L715.2,302.1L717.6,309.5L722.1,313.3L740.2,453.0L740.4,460.0L713.9,460.0L671.5,460.0L668.2,450.6L658.4,403.6Z","Uşak":"M224.5,228.2L231.5,223.8L246.2,228.2L250.1,251.9L235.4,265.4L219.7,261.8L203.4,265.5L193.0,257.9L198.5,234.7Z","Van":"M862.3,261.9L869.8,256.6L875.2,236.9L876.7,236.1L890.5,203.5L912.1,206.3L932.1,222.7L977.2,227.6L1000.0,235.0L1000.0,260.5L1000.0,274.0L926.5,302.6L897.8,292.1L892.5,297.8L866.2,301.1L855.1,274.0Z","Yozgat":"M516.7,223.0L493.9,226.7L475.3,204.1L470.5,203.6L455.6,192.4L454.7,190.9L453.6,170.4L496.0,156.7L497.0,154.9L508.1,148.1L541.7,177.1L529.9,198.6L530.4,204.4Z","Zonguldak":"M278.6,58.1L273.9,32.6L263.7,0.0L315.1,0.0L350.3,83.2L346.9,91.9L340.4,94.8L334.0,101.5L317.5,103.0Z","Aksaray":"M420.0,275.9L406.3,266.6L409.7,248.4L432.5,235.3L449.0,241.6L450.0,243.2L450.6,247.3L461.7,270.8L443.6,293.6L432.5,291.7Z","Bayburt":"M750.9,129.2L754.6,128.2L770.1,161.3L763.8,174.7L740.0,165.4L728.8,164.1L724.1,137.3L726.3,130.8Z","Karaman":"M376.6,338.5L378.0,322.9L387.9,314.8L406.2,317.2L416.2,330.4L449.9,340.9L443.2,362.6L431.2,366.4L406.7,354.9L398.8,357.9L393.0,378.8L373.7,386.4L358.7,359.3Z","Kırıkkale":"M394.6,195.6L399.5,164.7L415.5,150.4L428.9,151.8L432.2,151.1L441.1,151.9L453.6,170.4L454.7,190.9L418.5,190.9L402.9,199.6L398.4,199.5Z","Batman":"M812.0,260.9L817.2,276.3L803.9,294.9L805.1,309.9L779.7,317.7L772.7,313.9L769.2,293.8L785.0,282.3L782.8,257.8Z","Şırnak":"M833.1,309.9L837.1,306.0L863.2,304.2L866.2,301.1L892.5,297.8L901.0,390.1L886.6,460.0L883.1,460.0L826.8,460.0L813.1,315.9Z","Bartın":"M370.5,74.5L366.7,74.9L350.3,83.2L315.1,0.0L343.9,0.0L380.3,0.0L385.3,67.8Z","Ardahan":"M857.1,118.9L844.3,118.2L840.1,113.8L851.5,82.4L830.9,16.2L830.1,0.0L946.9,0.0L1000.0,0.0L1000.0,69.5L978.9,85.1L899.7,110.5L874.6,108.5Z","Iğdır":"M933.1,180.7L919.5,181.8L914.4,176.1L894.0,171.7L887.2,159.2L932.7,134.5L953.4,116.6L978.9,85.1L1000.0,69.5L1000.0,235.0L977.2,227.6Z","Yalova":"M219.1,111.6L222.6,113.4L226.0,129.0L207.2,139.8L206.5,139.5L184.7,141.2L165.8,125.9L153.2,93.3L198.4,112.6Z","Karabük":"M404.8,90.3L380.8,103.3L371.8,112.1L346.9,91.9L350.3,83.2L366.7,74.9L370.5,74.5L385.3,67.8L403.3,81.2Z","Kilis":"M603.6,435.2L567.6,370.2L587.7,354.1L591.5,356.4L610.4,361.0L668.2,450.6L671.5,460.0L616.4,460.0L612.2,453.2Z","Osmaniye":"M561.0,312.8L573.0,331.5L560.3,344.6L559.6,360.2L529.8,356.9L524.5,348.0L524.4,346.9L539.0,333.5L545.2,310.2Z","Düzce":"M313.3,108.2L307.9,125.4L284.1,119.4L281.8,115.5L280.7,105.3L276.4,93.6L278.6,58.1L317.5,103.0Z"},"provMeta":{"Adana":{"plate":"01","region":"Akdeniz","x":502.1,"y":352.1},"Adıyaman":{"plate":"02","region":"Güneydoğu Anadolu","x":645.9,"y":304.6},"Afyonkarahisar":{"plate":"03","region":"Ege","x":269.9,"y":242.1},"Ağrı":{"plate":"04","region":"Doğu Anadolu","x":877.6,"y":182.1},"Amasya":{"plate":"05","region":"Karadeniz","x":526.9,"y":124.0},"Ankara":{"plate":"06","region":"İç Anadolu","x":382.6,"y":169.0},"Antalya":{"plate":"07","region":"Akdeniz","x":278.2,"y":358.4},"Artvin":{"plate":"08","region":"Karadeniz","x":817.8,"y":90.9},"Aydın":{"plate":"09","region":"Ege","x":138.8,"y":299.6},"Balıkesir":{"plate":"10","region":"Marmara","x":141.2,"y":186.5},"Bilecik":{"plate":"11","region":"Marmara","x":242.7,"y":155.9},"Bingöl":{"plate":"12","region":"Doğu Anadolu","x":753.7,"y":234.0},"Bitlis":{"plate":"13","region":"Doğu Anadolu","x":831.9,"y":264.6},"Bolu":{"plate":"14","region":"Karadeniz","x":321.9,"y":119.0},"Burdur":{"plate":"15","region":"Akdeniz","x":257.8,"y":307.1},"Bursa":{"plate":"16","region":"Marmara","x":198.1,"y":153.4},"Çanakkale":{"plate":"17","region":"Marmara","x":69.3,"y":155.3},"Çankırı":{"plate":"18","region":"İç Anadolu","x":419.1,"y":127.1},"Çorum":{"plate":"19","region":"Karadeniz","x":484.6,"y":130.3},"Denizli":{"plate":"20","region":"Ege","x":199.5,"y":304.0},"Diyarbakır":{"plate":"21","region":"Güneydoğu Anadolu","x":740.6,"y":295.3},"Edirne":{"plate":"22","region":"Marmara","x":76.6,"y":59.6},"Elazığ":{"plate":"23","region":"Doğu Anadolu","x":691.5,"y":247.7},"Erzincan":{"plate":"24","region":"Doğu Anadolu","x":704.7,"y":180.2},"Erzurum":{"plate":"25","region":"Doğu Anadolu","x":791.6,"y":170.9},"Eskişehir":{"plate":"26","region":"İç Anadolu","x":269.0,"y":178.4},"Gaziantep":{"plate":"27","region":"Güneydoğu Anadolu","x":602.2,"y":348.4},"Giresun":{"plate":"28","region":"Karadeniz","x":651.2,"y":107.8},"Gümüşhane":{"plate":"29","region":"Karadeniz","x":704.2,"y":135.9},"Hakkari":{"plate":"30","region":"Doğu Anadolu","x":911.1,"y":316.5},"Hatay":{"plate":"31","region":"Akdeniz","x":542.9,"y":402.1},"Isparta":{"plate":"32","region":"Akdeniz","x":270.4,"y":304.6},"Mersin":{"plate":"33","region":"Akdeniz","x":469.1,"y":364.0},"İstanbul":{"plate":"34","region":"Marmara","x":194.2,"y":101.5},"İzmir":{"plate":"35","region":"Ege","x":104.8,"y":263.4},"Kars":{"plate":"36","region":"Doğu Anadolu","x":879.5,"y":127.1},"Kastamonu":{"plate":"37","region":"Karadeniz","x":427.3,"y":78.4},"Kayseri":{"plate":"38","region":"İç Anadolu","x":509.9,"y":244.0},"Kırklareli":{"plate":"39","region":"Marmara","x":108.7,"y":56.5},"Kırşehir":{"plate":"40","region":"İç Anadolu","x":445.8,"y":217.8},"Kocaeli":{"plate":"41","region":"Marmara","x":239.8,"y":116.5},"Konya":{"plate":"42","region":"İç Anadolu","x":364.7,"y":297.8},"Kütahya":{"plate":"43","region":"Ege","x":242.7,"y":200.9},"Malatya":{"plate":"44","region":"Doğu Anadolu","x":648.3,"y":267.7},"Manisa":{"plate":"45","region":"Ege","x":118.9,"y":250.9},"Kahramanmaraş":{"plate":"46","region":"Akdeniz","x":580.8,"y":315.9},"Mardin":{"plate":"47","region":"Güneydoğu Anadolu","x":764.9,"y":332.7},"Muğla":{"plate":"48","region":"Ege","x":164.1,"y":339.0},"Muş":{"plate":"49","region":"Doğu Anadolu","x":801.8,"y":243.4},"Nevşehir":{"plate":"50","region":"İç Anadolu","x":472.5,"y":250.9},"Niğde":{"plate":"51","region":"İç Anadolu","x":471.0,"y":291.5},"Ordu":{"plate":"52","region":"Karadeniz","x":626.5,"y":103.4},"Rize":{"plate":"53","region":"Karadeniz","x":754.7,"y":100.9},"Sakarya":{"plate":"54","region":"Marmara","x":263.1,"y":115.9},"Samsun":{"plate":"55","region":"Karadeniz","x":551.2,"y":84.0},"Siirt":{"plate":"56","region":"Güneydoğu Anadolu","x":823.7,"y":294.0},"Sinop":{"plate":"57","region":"Karadeniz","x":493.9,"y":38.4},"Sivas":{"plate":"58","region":"İç Anadolu","x":584.7,"y":180.2},"Tekirdağ":{"plate":"59","region":"Marmara","x":122.8,"y":103.4},"Tokat":{"plate":"60","region":"Karadeniz","x":561.9,"y":145.2},"Trabzon":{"plate":"61","region":"Karadeniz","x":715.8,"y":102.1},"Tunceli":{"plate":"62","region":"Doğu Anadolu","x":707.6,"y":220.3},"Şanlıurfa":{"plate":"63","region":"Güneydoğu Anadolu","x":670.7,"y":342.1},"Uşak":{"plate":"64","region":"Ege","x":215.1,"y":247.1},"Van":{"plate":"65","region":"Doğu Anadolu","x":893.6,"y":258.4},"Yozgat":{"plate":"66","region":"İç Anadolu","x":477.3,"y":175.9},"Zonguldak":{"plate":"67","region":"Karadeniz","x":330.7,"y":74.0},"Aksaray":{"plate":"68","region":"İç Anadolu","x":439.5,"y":266.5},"Bayburt":{"plate":"69","region":"Karadeniz","x":740.6,"y":148.4},"Karaman":{"plate":"70","region":"İç Anadolu","x":400.1,"y":340.9},"Kırıkkale":{"plate":"71","region":"İç Anadolu","x":414.2,"y":174.0},"Batman":{"plate":"72","region":"Güneydoğu Anadolu","x":784.3,"y":297.1},"Şırnak":{"plate":"73","region":"Güneydoğu Anadolu","x":848.9,"y":319.6},"Bartın":{"plate":"74","region":"Karadeniz","x":357.4,"y":62.7},"Ardahan":{"plate":"75","region":"Doğu Anadolu","x":860.6,"y":95.3},"Iğdır":{"plate":"76","region":"Doğu Anadolu","x":925.7,"y":169.6},"Yalova":{"plate":"77","region":"Marmara","x":208.3,"y":123.4},"Karabük":{"plate":"78","region":"Karadeniz","x":371.0,"y":89.6},"Kilis":{"plate":"79","region":"Güneydoğu Anadolu","x":589.5,"y":369.6},"Osmaniye":{"plate":"80","region":"Akdeniz","x":547.3,"y":347.8},"Düzce":{"plate":"81","region":"Karadeniz","x":300.1,"y":112.1}}};
+  const ALUMNI_V2 = {"progs":["Beden Eğitimi ve Spor Öğretmenliği","Bilgisayar ve Öğretim Teknolojileri Eğitimi","Eğitim Programları ve Öğretim","Eğitim Yönetimi","Fen Bilgisi Eğitimi","Matematik Eğitimi","Müzik Eğitimi","Okul Öncesi Eğitimi","Rehberlik ve Psikolojik Danışma","Sosyal Bilgiler Eğitimi","Sınıf Eğitimi","Türkçe Eğitimi","İngiliz Dili Eğitimi"],"titles":["Prof. Dr.","Doç. Dr.","Dr. Öğr. Üyesi","Öğr. Gör.","Arş. Gör."],"levels":["Doktora","Tezli YL"],"unis":[["Abdullah Gül","Kayseri","İç Anadolu",504.4,238.4],["Adıyaman","Adıyaman","Güneydoğu Anadolu",645.9,304.6],["Afyon Kocatepe","Afyonkarahisar","Ege",269.5,238.4],["Akdeniz","Antalya","Akdeniz",275.3,358.4],["Aksaray","Aksaray","İç Anadolu",437.5,269.0],["Amasya","Amasya","Karadeniz",526.9,124.0],["Anadolu","Eskişehir","İç Anadolu",264.0,173.8],["Atatürk","Erzurum","Doğu Anadolu",790.1,170.9],["Ağrı İbrahim Çeçen","Ağrı","Doğu Anadolu",877.6,182.1],["Bartın","Bartın","Karadeniz",357.4,62.7],["Batman","Batman","Güneydoğu Anadolu",784.8,297.1],["Bayburt","Bayburt","Karadeniz",740.6,148.4],["Bilecik Şeyh Edebali","Bilecik","Marmara",242.3,152.8],["Bingöl","Bingöl","Doğu Anadolu",753.7,234.0],["Bitlis Eren","Bitlis","Doğu Anadolu",834.3,259.6],["Dicle","Diyarbakır","Güneydoğu Anadolu",740.6,295.3],["Doğuş","İstanbul","Marmara",210.9,106.5],["Erciyes","Kayseri","İç Anadolu",516.3,248.2],["Erzincan Binali Yıldırım","Erzincan","Doğu Anadolu",704.7,180.2],["Eskişehir Osmangazi","Eskişehir","İç Anadolu",271.0,184.2],["Fırat","Elazığ","Doğu Anadolu",690.6,247.1],["Gazi","Ankara","İç Anadolu",377.7,164.4],["Gaziantep","Gaziantep","Güneydoğu Anadolu",593.8,347.6],["Gaziantep İslam Bilim ve Teknoloji","Gaziantep","Güneydoğu Anadolu",610.1,354.9],["Giresun","Giresun","Karadeniz",651.2,107.8],["Hakkari","Hakkari","Doğu Anadolu",911.1,316.5],["Harran","Şanlıurfa","Güneydoğu Anadolu",671.1,341.5],["Hatay Mustafa Kemal","Hatay","Akdeniz",544.9,394.0],["Hitit","Çorum","Karadeniz",484.6,130.3],["Kafkas","Kars","Doğu Anadolu",878.5,128.4],["Kahramanmaraş Sütçü İmam","Kahramanmaraş","Akdeniz",580.8,315.2],["Karabük","Karabük","Karadeniz",372.9,89.0],["Kilis 7 Aralık","Kilis","Güneydoğu Anadolu",589.5,369.6],["Kırşehir Ahi Evran","Kırşehir","İç Anadolu",445.8,217.8],["Malatya Turgut Özal","Malatya","Doğu Anadolu",643.3,256.8],["Mardin Artuklu","Mardin","Güneydoğu Anadolu",764.4,332.1],["Muş Alparslan","Muş","Doğu Anadolu",801.8,243.4],["Nevşehir Hacı Bektaş Veli","Nevşehir","İç Anadolu",473.9,247.7],["Niğde Ömer Halisdemir","Niğde","İç Anadolu",468.1,293.4],["Ordu","Ordu","Karadeniz",630.8,104.0],["Osmaniye Korkut Ata","Osmaniye","Akdeniz",545.8,349.6],["Polis Akademisi","Ankara","İç Anadolu",384.2,181.5],["Recep Tayyip Erdoğan","Rize","Karadeniz",753.2,99.6],["Selçuk","Konya","İç Anadolu",365.6,287.7],["Siirt","Siirt","Güneydoğu Anadolu",823.7,294.0],["Sinop","Sinop","Karadeniz",493.9,37.7],["Sivas Bilim ve Teknoloji","Sivas","İç Anadolu",577.2,172.8],["Sivas Cumhuriyet","Sivas","İç Anadolu",588.2,186.7],["Süleyman Demirel","Isparta","Akdeniz",269.5,300.3],["Tokat Gaziosmanpaşa","Tokat","Karadeniz",558.5,144.0],["Trabzon","Trabzon","Karadeniz",709.5,100.9],["Trakya","Edirne","Marmara",79.5,62.1],["Van Yüzüncü Yıl","Van","Doğu Anadolu",889.2,254.0],["Yozgat Bozok","Yozgat","İç Anadolu",476.9,178.4],["Yıldız Teknik","İstanbul","Marmara",193.6,92.0],["Çankırı Karatekin","Çankırı","İç Anadolu",419.1,127.1],["İnönü","Malatya","Doğu Anadolu",657.7,272.0],["İstanbul 29 Mayıs","İstanbul","Marmara",206.0,95.2],["İstanbul-Cerrahpaşa","İstanbul","Marmara",172.5,105.7],["Şırnak","Şırnak","Güneydoğu Anadolu",848.9,319.6]],"grads":[["NİYAZİ ÖZER",3,2010,0,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ARDA EDEN",6,2011,0,54,"Sanat ve Tasarım F.","Müzik",0,0,-1],["LEVENT DEĞİRMENCİOĞLU",6,2011,1,17,"Güzel Sanatlar F.","Müzik",0,0,-1],["SÜLEYMAN NİHAT ŞAD",2,2011,0,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ÖZLEM ÖZALTUNOĞLU",6,2011,0,47,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["ABDULLAH ATLİ",8,2012,0,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ALİ AYHAN",6,2012,0,56,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["ALİ KORKUT ULUDAĞ",6,2012,0,7,"Kazım Karabekir Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["BARIŞ TOPTAŞ",6,2012,0,1,"Devlet Konservatuvarı","Müzikoloji",0,0,-1],["EZLAM SUSAM",2,2012,2,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["TANER ULUÇAY",6,2012,2,18,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["ALİ KIŞ",3,2013,0,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["BETÜL KARAGÖZ",6,2013,1,56,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["HATİCE YILDIZ",2,2013,1,47,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["MEHMET ALİ AKIN",3,2013,0,35,"Edebiyat F.","Eğitim Bilimleri",0,0,-1],["MERAL ÖNER SÜNKÜR",2,2013,2,15,"Ziya Gökalp Eğitim F.","Temel Eğitim",0,0,-1],["ÖMER KARAMAN",8,2013,0,39,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ŞULE FIRAT DURDUKOCA",2,2013,0,29,"Dede Korkut Eğitim F.","Eğitim Bilimleri",0,0,-1],["AHMET BOZAK",3,2014,1,27,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ENGİN GÜRPINAR",6,2014,0,56,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["HÜSEYİN POLAT",11,2014,3,21,"Yabancı Diller YO","Yabancı Diller",0,0,-1],["MUSTAFA ERSOY",2,2014,1,47,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ONUR ZAHAL",6,2014,0,56,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["SEVDA KOÇ",2,2014,0,44,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["SUAT ÇAPUK",2,2014,2,1,"Eğitim F.","Temel Eğitim",0,0,-1],["İSMAİL ŞAN",2,2014,0,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ŞEFİK KARTAL",2,2014,1,49,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["BATTAL GÖLDAĞ",2,2015,1,56,"Malatya OSB MYO","Bilgisayar Teknolojileri",0,0,-1],["ERHAN AKIN",11,2015,0,44,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["ESRA AÇIKGÜL FIRAT",4,2015,1,1,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,0,-1],["MEHMET ALVER",11,2015,0,24,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["YAŞAR ÖZELMA",6,2015,1,48,"Güzel Sanatlar F.","Müzik",0,0,-1],["ZERRİN BÖLÜKBAŞI MACİT",8,2015,2,19,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ÖZLEM TOLAN",8,2015,1,15,"Sezai Karakoç Edebiyat F.","Psikoloji",0,0,-1],["AYŞE ATEŞ",11,2016,1,56,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["BEKİR GÖKÇE",11,2016,2,42,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["CANAN DEMİR YILDIZ",3,2016,0,36,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["CİHAN TABAK",6,2016,2,26,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["DERYA KAÇMAZ",6,2016,2,47,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["DİDEM DÖĞER",6,2016,2,15,"Ziya Gökalp Eğitim F.","Güzel Sanatlar Eğitimi",0,2012,6],["FATMA KÖYBAŞI",3,2016,0,47,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["GAMZE AKKAYA",4,2016,1,56,"Eğitim F.","Özel Eğitim",0,0,-1],["GÜLNUR CANDAN HAMURCU",2,2016,2,17,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["KÜBRA DİLEK TANKIZ",6,2016,1,56,"Eğitim F.","Güzel Sanatlar Eğitimi",0,2011,6],["NİLGÜN ÖZTÜRK",8,2016,1,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["SAADET KÖSRELİ",6,2016,2,18,"Eğitim F.","Güzel Sanatlar Eğitimi",0,2012,6],["SERVET ATİK",3,2016,0,56,"Eğitim F.","Eğitim Bilimleri",0,2012,3],["SUZAN CANLI",3,2016,1,38,"Eğitim F.","Eğitim Bilimleri",0,2011,3],["ŞEFİKA TOPALAK",6,2016,1,50,"Fatih Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["BAHAR DOĞAN",11,2017,1,56,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,2011,11],["DİLEK KIRNIK",10,2017,2,26,"Eğitim F.","Temel Eğitim",0,0,-1],["EBRU KORKMAZ",5,2017,1,20,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,0,-1],["FATİH PEHLİVAN",3,2017,3,56,"Yabancı Diller YO","Yabancı Diller",0,0,-1],["GÜLŞAH DURMUŞ",11,2017,2,45,"Fen-Edebiyat F.","Türk Dili ve Edebiyatı",0,2011,11],["HÜSEYİN AKAR",3,2017,0,32,"Muallim Rıfat Eğitim F.","Eğitim Bilimleri",0,0,-1],["KÜBRA AÇIKGÜL",5,2017,1,56,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,2012,5],["MÜNİR ŞAHİN",3,2017,1,49,"Erbaa Sosyal ve Beşeri Bil. F.","İletişim ve Tasarımı",0,0,-1],["OSMAN TAYYAR ÇELİK",3,2017,0,56,"Sağlık Bilimleri F.","Çocuk Gelişimi",0,0,-1],["SONER OKAN",6,2017,1,30,"Güzel Sanatlar F.","Müzik",0,0,-1],["YALÇIN KARALI",10,2017,1,56,"Eğitim F.","Temel Eğitim",0,2012,2],["YASİN DEMİR",8,2017,1,30,"İnsan ve Toplum Bil. F.","Psikoloji",0,0,-1],["AHMET BAŞKAN",11,2018,1,28,"İnsan ve Toplum Bil. F.","Türk Dili ve Edebiyatı",0,0,-1],["EBRU KÜKEY",5,2018,2,20,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,0,-1],["FEHMİ DEMİR",10,2018,2,44,"Eğitim F.","Temel Eğitim",0,2013,10],["GÜLŞAH GÜRKAN",4,2018,2,34,"Akçadağ MYO","Veterinerlik",0,2013,4],["HASAN KURNAZ",11,2018,1,22,"Nizip Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,2013,11],["HATİCE ÖZGAN SUCU",2,2018,3,37,"Yabancı Diller YO","Yabancı Diller",0,0,-1],["MURAT KAMİL İNANICI",6,2018,1,7,"Kazım Karabekir Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["MUSTAFA DEMİR",2,2018,1,11,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["MUSTAFA PAMUK",8,2018,1,43,"Eğitim F.","Eğitim Bilimleri",0,2013,8],["NESİP DEMİRBİLEK",3,2018,2,13,"Genç MYO","Çocuk Bakımı ve Gençlik Hizmetleri",0,0,-1],["SELÇUK FIRAT",5,2018,2,1,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["SÜMEYRA AKKAYA",10,2018,1,56,"Eğitim F.","Temel Eğitim",0,2013,10],["UFUK ERDOĞAN",3,2018,1,20,"Eğitim F.","Eğitim Bilimleri",0,2012,3],["ÜMİT FERİT ALDIM",10,2018,2,20,"Eğitim F.","Yabancı Diller Eğitimi",0,0,-1],["AZİZ İLHAN",5,2019,1,56,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,0,-1],["CELALETTİN KORKMAZ",3,2019,1,20,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["FİGEN KASAPOĞLU",8,2019,1,57,"Eğitim F.","Eğitim Bilimleri",0,2013,8],["KERİM BAKİ KALAN",6,2019,2,18,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["LEVENT ÜNLÜ",6,2019,2,18,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["MEHMET EROĞLU",2,2019,1,20,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["MEHMET GÜNEŞ AÇIKGÖZ",6,2019,1,56,"Güzel Sanatlar ve Tasarım F.","Müzik Bilimleri",0,2015,6],["MERVE TAŞCAN",4,2019,2,48,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,2013,4],["METİN KIRBAÇ",3,2019,2,56,"Eğitim F.","Eğitim Bilimleri",0,2013,3],["MUSTAFA KAYA",11,2019,1,52,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["OLCAY KORKMAZ",6,2019,2,34,"Sanat, Tasarım ve Mimarlık F.","Müzik",0,0,-1],["SEDAT EROL",11,2019,1,1,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["SONGÜL PEKTAŞ",6,2019,2,5,"Eğitim F.","Temel Eğitim",0,2013,6],["YAKUP AÇAR",6,2019,1,29,"Dede Korkut Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["ŞÜKRÜ GÖKTUĞ KALAYCIOĞLU",6,2019,2,49,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["ABDULLAH MANAP",8,2020,2,10,"Fen-Edebiyat F.","Psikoloji",0,0,-1],["ALİ CULHA",3,2020,1,26,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["AYHAN KOÇ",2,2020,2,18,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["CEM ŞENOL",2,2020,3,15,"Ergani MYO","Çocuk Bakımı ve Gençlik Hizmetleri",0,0,-1],["ERKAN AYDIN",11,2020,1,4,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["ESRA MACİT",5,2020,2,25,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,2013,5],["EZGİ SUMBAS",8,2020,1,56,"Eğitim F.","Eğitim Bilimleri",0,2016,8],["HALİL KARADAŞ",3,2020,1,35,"Edebiyat F.","Eğitim Bilimleri",0,0,-1],["HASAN AÇILMIŞ",6,2020,2,22,"Türk Musikisi Devlet Konservatuvarı","Ses Eğitimi",0,0,-1],["KAMİL ONUR KARATAŞ",6,2020,2,50,"Devlet Konservatuvarı","Müzik",0,0,-1],["KEMAL NAZLI",3,2020,2,13,"Solhan Sağlık Hizmetleri MYO","Çocuk Bakımı ve Gençlik Hizmetleri",0,0,-1],["RAMAZAN ŞİMŞEK",11,2020,1,37,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["SERDAL POÇAN",5,2020,1,13,"Genç MYO","Bilgisayar Teknolojileri",0,0,-1],["SÜMEYYE MERMER",3,2020,2,47,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["TUNA TAŞDEMİR",6,2020,2,34,"Sanat, Tasarım ve Mimarlık F.","Sahne Sanatları",0,0,-1],["ASLI TUNCA",8,2021,2,34,"Sosyal ve Beşeri Bil. F.","Psikoloji",0,0,-1],["CANAN ÇİTİL AKYOL",8,2021,1,47,"Edebiyat F.","Psikoloji",0,2016,8],["FERDİ KARAÖNÇEL",6,2021,1,34,"Sanat, Tasarım ve Mimarlık F.","Müzik",0,0,-1],["HÜSEYİN YILMAZ",6,2021,1,29,"Dede Korkut Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["MAHSUM AVCI",8,2021,2,13,"Fen-Edebiyat F.","Psikoloji",0,0,-1],["NURİ ERDEMİR",8,2021,2,56,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["NİHAT KÖSE",2,2021,2,20,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ONUR BALI",3,2021,2,8,"Eğitim F.","Eğitim Bilimleri",0,2015,3],["RAMAZAN ÖZKUL",3,2021,1,26,"Eğitim F.","Eğitim Bilimleri",0,2014,3],["SELAHATTİN TOPBAŞ",11,2021,2,55,"İnsan ve Toplum Bil. F.","Türk Dili ve Edebiyatı",0,0,-1],["TEYMUR EROL",11,2021,1,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["ZEYNEP UMUR ERKUŞ",3,2021,2,20,"Eğitim F.","Eğitim Bilimleri",0,2015,3],["İCLAL ALKAN",4,2021,2,56,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,2015,4],["AHMET CİHAN BULUNDU",11,2022,2,1,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["AHMET UYAR",2,2022,2,27,"Antakya MYO","Bilgisayar Teknolojileri",0,0,-1],["AYŞE BECEL",11,2022,3,22,"Sosyal Bilimler MYO","Büro Hizmetleri ve Sekreterlik",0,0,-1],["BURHAN ÜZÜM",2,2022,2,44,"Sosyal Bilimler MYO","Çocuk Bakımı ve Gençlik Hizmetleri",0,0,-1],["EMRE YÜCELAND",6,2022,2,8,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["MUHAMMET HANİFİ KERVANCIOĞLU",6,2022,3,3,"Rektörlük","",0,0,-1],["NURAY YILDIRIM",2,2022,3,20,"Sosyal Bilimler MYO","Büro Hizmetleri ve Sekreterlik",0,0,-1],["RUKİYE IŞIK AYDIN",11,2022,2,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,2017,11],["RÜSTEM GÖKTÜRK HAYLI",8,2022,2,20,"Eğitim F.","Eğitim Bilimleri",0,2016,8],["SEMA NACAR",5,2022,4,56,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",0,2015,5],["SİNEM MİRAÇ ÖZTÜRK",6,2022,2,30,"Güzel Sanatlar F.","Müzik",0,0,-1],["SİYAR KÖKSAL",6,2022,2,25,"Güzel Sanatlar F.","Müzik",0,0,-1],["ÖZGE KAYA",6,2022,2,37,"Eğitim F.","Güzel Sanatlar Eğitimi",0,0,-1],["İHSAN GÜZEL",11,2022,2,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,2014,11],["ŞERİF GAYRETLİ",6,2022,2,15,"Devlet Konservatuvarı","Türk Müziği",0,2015,6],["EMİNE KAYA",2,2023,2,1,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["ENGİN TURĞUT",8,2023,2,52,"Eğitim F.","Eğitim Bilimleri",0,0,-1],["METİN ÇELİK",8,2023,2,44,"Fen-Edebiyat F.","Psikoloji",0,2018,8],["NURULLAH AYKAÇ",11,2023,2,15,"Ziya Gökalp Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["PERÇİN DEMİRKOL YALÇIN",6,2023,2,15,"Devlet Konservatuvarı","Ses Eğitimi",0,2013,6],["SERAP YAĞMUR İLHAN",6,2023,2,20,"Devlet Konservatuvarı","Türk Müziği",0,2018,6],["SERDAR BOZAN",3,2023,3,35,"Midyat MYO","Çocuk Bakımı ve Gençlik Hizmetleri",0,0,-1],["YASİN TURAN",2,2023,3,0,"Yabancı Diller YO","Yabancı Diller",0,0,-1],["YUNUS ŞAKİROĞLU",11,2023,2,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,0,-1],["BİLGEHAN AYCAN",6,2024,2,34,"Sanat, Tasarım ve Mimarlık F.","Sahne Sanatları",0,2018,6],["ELVAN GÖKÇEN",2,2024,2,26,"Şanlıurfa Sosyal Bilimler MYO","Çocuk Bakımı ve Gençlik Hizmetleri",0,0,-1],["ENES FURKAN DANACI",6,2024,4,56,"Eğitim F.","Güzel Sanatlar Eğitimi",0,2018,6],["GÜLŞAH GENÇER",11,2024,3,56,"Rektörlük","",0,2018,11],["MERT ŞEN",10,2024,2,56,"Eğitim F.","Temel Eğitim",0,0,-1],["MUSTAFA ÖZMEN",8,2024,2,13,"Sağlık Hizmetleri MYO","Çocuk Bakımı ve Gençlik Hizmetleri",0,2019,8],["NURŞEN YILDIRIM",11,2024,2,34,"Sosyal ve Beşeri Bil. F.","Türk Dili ve Edebiyatı",0,2018,11],["NİHAL BAŞAK UZUN",6,2024,4,52,"Güzel Sanatlar F.","Müzik",0,0,-1],["ZAFER AKINCIOĞLU",6,2024,2,29,"Devlet Konservatuvarı","Geleneksel Türk Müziği",0,0,-1],["ÜMİT YAKAR",2,2024,3,56,"Yabancı Diller YO","Yabancı Diller",0,2019,2],["AHMET KARAKAŞ",3,2025,2,32,"Muallim Rıfat Eğitim F.","Eğitim Bilimleri",0,0,-1],["FEYZİ BERAT KAPLAN",6,2025,3,7,"Türk Musikisi Devlet Konservatuvarı","Türk Müziği",0,0,-1],["SABRİ ANIK",3,2025,3,59,"Rektörlük","",0,0,-1],["SAVAŞ AYDIN",3,2025,3,56,"Yabancı Diller YO","Yabancı Diller",0,0,-1],["YAHYA ADANIR",2,2025,3,36,"Rektörlük","",0,2019,2],["BİRKAN GÜNEŞ",8,2026,3,12,"Gölpazarı MYO","Sosyal Hizmetler",0,0,-1],["FERİDE SEL",2,2026,3,56,"Yabancı Diller YO","",0,2018,2],["OĞUZHAN TOKER",10,2026,4,20,"Eğitim F.","Temel Eğitim",0,0,-1],["YELİZ YAZICI DEMİR",8,2026,3,45,"Gerze MYO","",0,0,-1],["YILMAZ KILAVUZ",2,2026,3,36,"Yabancı Diller YO","Yabancı Diller",0,2019,2],["İBRAHİM HALİL DOĞAN",9,2026,4,56,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,2021,9],["İLBİLGE İNAL",6,2026,2,15,"Devlet Konservatuvarı","Ses Eğitimi",0,2019,6],["GÖKMEN KARATAŞ",6,2019,2,34,"Sanat, Tasarım ve Mimarlık F.","Müzik",0,0,-1],["GÜLŞEN CAN",11,2022,4,25,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",0,2012,11],["EMİNE ER",8,2023,2,29,"Dede Korkut Eğitim F.","Eğitim Bilimleri",0,0,-1],["ALİ KILIÇ",2,2024,3,56,"Rektörlük","",0,0,-1],["DERYA YILMAZ TANATAŞ",2,2025,3,18,"Rektörlük","",0,2010,2],["MEHMET ALİ YILDIZ",8,2010,0,1,"Fen-Edebiyat F.","Psikoloji",1,2010,8],["MUSTAFA EMEK",11,2010,2,30,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2010,11],["BİJEN FİLİZ",0,2011,0,2,"Spor Bilimleri F.","Antrenörlük Eğitimi",1,2011,0],["ERSİN AYCAN",11,2011,1,56,"İletişim F.","Radyo, Televizyon ve Sinema",1,2011,11],["FATMA KILÇIK",3,2011,1,58,"Hasan Ali Yücel Eğitim F.","Eğitim Bilimleri",1,2011,3],["HACER DOLANBAY",9,2011,1,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2011,9],["HÜLYA SÖNMEZ",11,2011,0,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2011,11],["MEHMET KANAK",7,2011,0,47,"Eğitim F.","Temel Eğitim",1,2011,7],["NUR HÜMEYRA ÖZDEMİR",11,2011,1,18,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2011,11],["SERCAN ÖZKELEŞ",6,2011,0,39,"Müzik ve Sahne Sanatları F.","Müzikoloji",1,2011,6],["SERPİL PEKDOĞAN",7,2011,0,56,"Eğitim F.","Temel Eğitim",1,2011,7],["AYŞEN DEMİR",3,2012,2,40,"İnsan ve Toplum Bil. F.","İngiliz Dili ve Edebiyatı",1,2012,3],["FİLİZ AYDEMİR",7,2012,1,1,"Eğitim F.","Temel Eğitim",1,2012,7],["MURAT CANPOLAT",8,2012,1,56,"Eğitim F.","Eğitim Bilimleri",1,2012,8],["İMRAY NUR",7,2012,2,40,"Sağlık Hizmetleri MYO","Çocuk Bakımı ve Gençlik Hizmetleri",1,2012,7],["ASLI KARTOL",8,2013,2,51,"Eğitim F.","Eğitim Bilimleri",1,2013,8],["CEM TÜMLÜ",8,2013,2,6,"Engelliler Araştırma Enstitüsü","Zihin Engelliler ABD",1,2013,8],["HAMZA YAKAR",9,2013,1,33,"Eğitim F.","Eğitim Bilimleri",1,2013,9],["SONGÜL ÇAKMAK",6,2013,3,52,"Türk Müziği Devlet Konservatuvarı","Geleneksel Türk Müziği",1,2013,6],["ÖZCAN EKİCİ",9,2013,1,15,"Ziya Gökalp Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2013,9],["M.BURAK ÇAKIN",11,2014,1,36,"İlahiyat F.","İslam Tarihi ve Sanatları",1,2014,11],["PINAR POLAT",7,2014,2,35,"Midyat MYO","Çocuk Bakımı ve Gençlik Hizmetleri",1,2014,7],["FATİH KAYA",9,2015,2,56,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2015,9],["FIRAT ALTUN",6,2015,2,26,"Eğitim F.","Güzel Sanatlar Eğitimi",1,2015,6],["GÖKAY KELDAL",8,2015,1,56,"Fen-Edebiyat F.","Psikoloji",1,2015,8],["HALİL İMİK",6,2015,2,54,"Sanat ve Tasarım F.","Müzik",1,2015,6],["OĞUZHAN NACAROĞLU",4,2015,1,47,"Eğitim F.","Matematik ve Fen Bilimleri Eğitimi",1,2015,4],["YASEMİN KARATAŞ",6,2015,1,1,"Devlet Konservatuvarı","Müzikoloji",1,2015,6],["ÜLKÜ ULUKAYA",9,2015,1,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2015,9],["HABİBE BİLGİLİ",8,2016,2,32,"Muallim Rıfat Eğitim F.","Eğitim Bilimleri",1,2016,8],["MURAT TUNCER",7,2016,2,20,"Eğitim F.","Temel Eğitim",1,2016,7],["İLYAS AKKUŞ",1,2016,3,56,"Rektörlük","",1,2016,1],["SİMGE KARAKAŞ",4,2017,2,49,"Eğitim F.","Özel Eğitim",1,2017,4],["YUSUF KALINKARA",1,2017,2,23,"Bilişim Teknolojileri MYO","Bilgisayar Teknolojileri",1,2017,1],["MURAT SALUR",9,2018,2,36,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2018,9],["TUĞBA TÜMEN",11,2018,3,14,"Rektörlük","Ortak Dersler",1,2018,11],["CANAN POLATER",10,2019,4,9,"Eğitim F.","Temel Eğitim",1,2019,10],["EZGİ AKMENÇE",2,2019,3,20,"Yabancı Diller YO","Yabancı Diller",1,2019,2],["MEHMET NAFİ KILINÇ",11,2019,3,35,"Rektörlük","",1,2019,11],["OĞUZHAN YILDIRIM",8,2019,2,30,"Eğitim F.","Eğitim Bilimleri",1,2019,8],["TARIK İNCE",2,2019,3,34,"Yabancı Diller YO","Yabancı Diller",1,2019,2],["YUNUS ALP",1,2019,3,44,"Teknik Bilimler MYO","Bilgisayar Teknolojileri",1,2019,1],["AYŞENUR AĞAOĞLU",2,2020,3,18,"Kemaliye H. A. Akın Uygulamalı Bilimler YO","Gastronomi ve Mutfak Sanatları",1,2020,2],["HASAN BATMAZ",8,2020,2,31,"İnsan ve Toplum Bil. F.","Psikoloji",1,2020,8],["MESUT YILMAZ",7,2020,3,34,"Battalgazi MYO","Çocuk Bakımı ve Gençlik Hizmetleri",1,2020,7],["NURİ TÜRK",8,2020,2,44,"Eğitim F.","Eğitim Bilimleri",1,2020,8],["YASİN TOK",7,2020,2,56,"Sağlık Bilimleri F.","Çocuk Gelişimi",1,2020,7],["YEKTA YARAY",7,2020,3,15,"Ergani MYO","Çocuk Bakımı ve Gençlik Hizmetleri",1,2020,7],["HANDE HASİBE ARSLAN",7,2021,3,59,"Sağlık Hizmetleri MYO","Çocuk Bakımı ve Gençlik Hizmetleri",1,2021,7],["HİLAL SUCU",1,2021,3,16,"MYO","Bilgisayar Teknolojileri",1,2021,1],["SEDA NUR ÖZBEY",7,2021,3,47,"Gemerek MYO","Çocuk Bakımı ve Gençlik Hizmetleri",1,2021,7],["ABDULMELİK DERİNKÖK",1,2022,3,12,"Pazaryeri MYO","Bilgisayar Teknolojileri",1,2022,1],["HARUN BARIŞ",6,2022,3,34,"Sanat, Tasarım ve Mimarlık F.","Müzik",1,2022,6],["HARUN EKİNCİ",1,2022,3,20,"Teknik Bilimler MYO","Bilgisayar Teknolojileri",1,2022,1],["SAKHAVAT ALIYEV",6,2022,3,31,"Safranbolu F. Toker Güzel Sanatlar ve Tasarım F.","Müzik",1,2022,6],["İBRAHİM GÜLTEKİN",8,2022,4,56,"Eğitim F.","Eğitim Bilimleri",1,2022,8],["İBRAHİM KAYA",1,2022,3,46,"Rektörlük","",1,2022,1],["LATİF GÖKALP",9,2023,3,53,"Şefaatli MYO","Mülkiyet Koruma ve Güvenlik",1,2023,9],["İREM TAY",11,2023,3,34,"Rektörlük","",1,2023,11],["BÜŞRA GÜNDOĞDU",11,2024,4,8,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2024,11],["HAFSA ŞEHADET FİLİZ",9,2024,4,22,"Nizip Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2024,9],["MUHAMMET NAZİF KUTLU",12,2024,4,56,"Eğitim F.","Yabancı Diller Eğitimi",1,2024,12],["AKMYRAT SHAJYKOV",6,2025,3,34,"Sanat, Tasarım ve Mimarlık F.","",1,2025,6],["BİLGE TERTEMİZ",12,2025,4,35,"Edebiyat F.","Mütercim ve Tercümanlık",1,2025,12],["ÖZGE KIRMIZIBAYRAK",12,2025,4,20,"Eğitim F.","Yabancı Diller Eğitimi",1,2025,12],["İREM POLAT AÇIK",6,2025,3,34,"Sanat, Tasarım ve Mimarlık F.","Müzik",1,2025,6],["RÜMEYSA ZEYNEP DEMİR",9,2026,4,52,"Eğitim F.","Türkçe ve Sosyal Bilimler Eğitimi",1,2026,9],["İLAYDA ERDEM",12,2026,3,56,"Yabancı Diller YO","Yabancı Diller",1,2026,12],["ARZU ARSLAN",8,2018,4,20,"Eğitim F.","Eğitim Bilimleri (RPD)",1,2018,8],["OĞUZHAN OĞUZTÜRK",11,2019,3,47,"Rektörlük","",1,2019,11],["ÖMER KIYMAZ",2,2021,3,41,"Başkanlık","Yabancı Diller ve Türkçe Öğretimi",1,2021,2]]};
+
+  function normTr(s) {
+    return String(s || "").replace(/İ/g,"i").replace(/I/g,"i").replace(/ı/g,"i").replace(/Ş/g,"s").replace(/ş/g,"s").replace(/Ğ/g,"g").replace(/ğ/g,"g").replace(/Ü/g,"u").replace(/ü/g,"u").replace(/Ö/g,"o").replace(/ö/g,"o").replace(/Ç/g,"c").replace(/ç/g,"c").toLowerCase();
+  }
+  function formatNameTr(u) {
+    return u.split(/(\s+|\.)/).map(p => (!p || /^[\s.]+$/.test(p)) ? p : p.charAt(0) + p.slice(1).toLocaleLowerCase("tr-TR")).join("");
+  }
+  function esc(s) {
+    return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+
+  const UNI_LIST = ALUMNI_V2.unis.map((u, idx) => ({ idx, name: u[0], prov: u[1], region: u[2], x: u[3], y: u[4] }));
+  const UNI_BY_NAME = Object.fromEntries(UNI_LIST.map(u => [u.name, u]));
+
+  // Tuple: [name, progIdx, year, titleIdx, uniIdx, unit, dept, levelIdx, ylYearOr0, ylProgIdxOrNeg1]
+  const GRADS = ALUMNI_V2.grads.map((g, id) => {
+    const u = UNI_LIST[g[4]];
+    const isDok = g[7] === 0;
+    const hasYL = g[8] > 0;
+    const isDual = isDok && hasYL;
+    const ylProg = g[9] >= 0 ? ALUMNI_V2.progs[g[9]] : "";
+    const o = {
+      id, name: g[0], displayName: formatNameTr(g[0]),
+      program: ALUMNI_V2.progs[g[1]], year: g[2],
+      title: ALUMNI_V2.titles[g[3]], titleRank: g[3],
+      uni: u.name, prov: u.prov, region: u.region,
+      unit: g[5], dept: g[6],
+      level: ALUMNI_V2.levels[g[7]],
+      isDok, hasYL, isDual, ylYear: g[8], ylProg
+    };
+    o._q = normTr(`${o.name} ${o.program} ${o.ylProg} ${o.title} ${o.uni} ${o.prov} ${o.region} ${o.unit} ${o.dept} ${o.year} ${o.ylYear || ""}`);
+    return o;
+  });
+
+  const ALL_REGIONS = ["Doğu Anadolu", "Güneydoğu Anadolu", "İç Anadolu", "Karadeniz", "Akdeniz", "Marmara", "Ege"];
+  const ALL_YEARS = Array.from({ length: 17 }, (_, i) => 2010 + i);
+  const ORIGIN = { x: MAP_DATA.provMeta["Malatya"].x, y: MAP_DATA.provMeta["Malatya"].y };
+  const FOC = {
+    ALL: { zoom: 1.0, panX: 0, panY: 0 }, EAST: { zoom: 2.1, panX: -840, panY: -220 },
+    SEAST: { zoom: 2.3, panX: -880, panY: -450 }, CENTRAL: { zoom: 2.1, panX: -430, panY: -240 },
+    BLACKSEA: { zoom: 1.9, panX: -450, panY: -10 }, WEST: { zoom: 2.1, panX: -20, panY: -140 }
+  };
+
+  const st = {
+    level: "ALL", // ALL | DOK | ONLY_YL | ALL_YL
+    program: "ALL", title: "ALL", region: "ALL", yearMin: 2010, yearMax: 2026,
+    search: "", mapMode: "province", showFlows: true, showLabels: true,
+    selProv: null, selUni: null, tab: "directory", sort: "year_desc", mobOpen: false,
+    zoom: 1, panX: 0, panY: 0, foc: "ALL"
+  };
+
+  function activeYear(g) { return st.level === "ALL_YL" ? g.ylYear : g.year; }
+  function activeProg(g) { return st.level === "ALL_YL" ? g.ylProg : g.program; }
+
+  function filteredList() {
+    const q = normTr(st.search.trim());
+    return GRADS.filter(g => {
+      if (st.level === "DOK" && !g.isDok) return false;
+      if (st.level === "ONLY_YL" && g.isDok) return false;
+      if (st.level === "ALL_YL" && !g.hasYL) return false;
+      const prg = activeProg(g), yr = activeYear(g);
+      if (st.program !== "ALL" && prg !== st.program) return false;
+      if (st.title !== "ALL" && g.title !== st.title) return false;
+      if (st.region !== "ALL" && g.region !== st.region) return false;
+      if (yr < st.yearMin || yr > st.yearMax) return false;
+      if (q && !g._q.includes(q)) return false;
+      return true;
+    });
+  }
+  function isFiltered() {
+    return st.level !== "ALL" || st.program !== "ALL" || st.title !== "ALL" || st.region !== "ALL" || st.yearMin !== 2010 || st.yearMax !== 2026 || st.search.trim() !== "" || st.selProv !== null || st.selUni !== null;
+  }
+
+  const SVG_NS = "http://www.w3.org/2000/svg";
+  function sEl(tag, a = {}) {
+    const el = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(a)) el.setAttribute(k, v);
+    return el;
+  }
+
+  let curP = {}, curU = {};
+  const tip = $("emTip"), stage = $("emStage"), svg = $("emSvg"), vp = $("emVp");
+  let dragging = false, dragged = false, dStart = { x: 0, y: 0, panX: 0, panY: 0 };
+
+  function moveTip(e) {
+    const r = stage.getBoundingClientRect();
+    let l = e.clientX - r.left + 14, t = e.clientY - r.top + 14;
+    const tw = tip.offsetWidth || 235, th = tip.offsetHeight || 105;
+    if (l + tw > r.width - 8) l = e.clientX - r.left - tw - 14;
+    if (t + th > r.height - 8) t = e.clientY - r.top - th - 14;
+    tip.style.left = Math.max(8, l) + "px";
+    tip.style.top = Math.max(8, t) + "px";
+  }
+  function hideTip() { tip.classList.add("em-hidden"); }
+  function showPTip(e, p) {
+    const s = curP[p], pm = MAP_DATA.provMeta[p];
+    tip.innerHTML = (!s || s.total === 0)
+      ? `<div style="font-weight:700;">${esc(p)} <span style="font-weight:400;color:var(--em-muted);">(${pm.plate})</span></div><div style="color:var(--em-muted);margin-top:2px;">${esc(pm.region)} · Eşleşen kayıt yok</div>`
+      : `<div style="display:flex;justify-content:space-between;gap:10px;"><strong>${esc(p)}</strong><span class="em-badge em-b-turk">${s.total}</span></div><div style="color:var(--em-muted);margin-top:2px;">${esc(pm.region)}</div><div style="display:flex;gap:6px;margin-top:6px;"><span class="em-badge em-b-dok">Doktora: ${s.dok}</span><span class="em-badge em-b-yl">Yalnız YL: ${s.yl}</span></div><div style="color:var(--em-muted);margin-top:5px;">${esc(Array.from(s.unis).join(", "))}</div><div style="color:var(--em-turkuaz);font-weight:700;margin-top:4px;">Mezun listesi için tıklayın →</div>`;
+    tip.classList.remove("em-hidden");
+    moveTip(e);
+  }
+  function showUTip(e, u) {
+    const s = curU[u]; if (!s) return;
+    tip.innerHTML = `<div style="display:flex;justify-content:space-between;gap:10px;"><strong>${esc(u)}</strong><span class="em-badge em-b-turk">${s.total}</span></div><div style="color:var(--em-muted);margin-top:2px;">${esc(s.prov)} · ${esc(s.region)}</div><div style="display:flex;gap:6px;margin-top:6px;"><span class="em-badge em-b-dok">Doktora: ${s.dok}</span><span class="em-badge em-b-yl">Yalnız YL: ${s.yl}</span></div><div style="color:var(--em-turkuaz);font-weight:700;margin-top:4px;">Detay için tıklayın →</div>`;
+    tip.classList.remove("em-hidden");
+    moveTip(e);
+  }
+
+  function initMap() {
+    const defs = $("emDefs"); defs.innerHTML = "";
+    const cT = sEl("clipPath", { id: "emClipT" }); cT.appendChild(sEl("path", { d: MAP_DATA.thraceOutline }));
+    const cA = sEl("clipPath", { id: "emClipA" }); cA.appendChild(sEl("path", { d: MAP_DATA.anatoliaOutline }));
+    defs.appendChild(cT); defs.appendChild(cA);
+    const lp = $("emLProvs"); lp.innerHTML = "";
+    const addG = (cid, mp) => {
+      const g = sEl("g", { "clip-path": `url(#${cid})` });
+      for (const [pn, d] of Object.entries(mp)) {
+        const p = sEl("path", { d, "data-p": pn, class: "em-prov", fill: "var(--em-land)", stroke: "var(--em-card)", "stroke-width": "0.9" });
+        p.addEventListener("mouseenter", e => showPTip(e, pn));
+        p.addEventListener("mousemove", moveTip);
+        p.addEventListener("mouseleave", hideTip);
+        p.addEventListener("click", e => {
+          if (dragged) return;
+          e.stopPropagation();
+          st.selProv = (st.selProv === pn && !st.selUni) ? null : pn;
+          st.selUni = null;
+          render();
+        });
+        g.appendChild(p);
+      }
+      lp.appendChild(g);
+    };
+    addG("emClipT", MAP_DATA.thraceProvs);
+    addG("emClipA", MAP_DATA.anatoliaProvs);
+
+    const lc = $("emLCoast"); lc.innerHTML = "";
+    lc.appendChild(sEl("path", { d: MAP_DATA.thraceOutline, fill: "none", stroke: "var(--em-cool-gray)", "stroke-width": "1.35", "stroke-linejoin": "round" }));
+    lc.appendChild(sEl("path", { d: MAP_DATA.anatoliaOutline, fill: "none", stroke: "var(--em-cool-gray)", "stroke-width": "1.35", "stroke-linejoin": "round" }));
+
+    const ll = $("emLLakes"); ll.innerHTML = "";
+    for (const d of Object.values(MAP_DATA.lakes)) ll.appendChild(sEl("path", { d, fill: "var(--em-sea)", stroke: "var(--em-cool-gray)", "stroke-width": "0.75" }));
+
+    const lo = $("emLOrigin"); lo.innerHTML = "";
+    lo.appendChild(sEl("circle", { cx: ORIGIN.x, cy: ORIGIN.y, r: "10", fill: "none", stroke: "#FAB900", "stroke-width": "2.2", class: "em-pulse" }));
+  }
+
+  function applyTx() {
+    st.panX = Math.min(80, Math.max(1000 * (1 - st.zoom) - 80, st.panX));
+    st.panY = Math.min(60, Math.max(460 * (1 - st.zoom) - 60, st.panY));
+    vp.setAttribute("transform", `translate(${st.panX.toFixed(1)},${st.panY.toFixed(1)}) scale(${st.zoom.toFixed(3)})`);
+  }
+  function zoomAt(f, sx = 500, sy = 230) {
+    const nz = Math.min(4.5, Math.max(1.0, st.zoom * f));
+    const r = nz / st.zoom;
+    st.panX = sx - (sx - st.panX) * r; st.panY = sy - (sy - st.panY) * r; st.zoom = nz;
+    if (st.zoom <= 1.01) { st.zoom = 1; st.panX = 0; st.panY = 0; }
+    st.foc = ""; updFoc(); renderMap(filteredList());
+  }
+  function zoomPt(x, y, z = 2.3) { st.zoom = z; st.panX = 500 - x * z; st.panY = 230 - y * z; st.foc = ""; updFoc(); applyTx(); }
+  function updFoc() { root.querySelectorAll(".em-focus-pill").forEach(b => b.classList.toggle("em-active", b.dataset.foc === st.foc)); }
+
+  function renderMap(list) {
+    const ps = {}, us = {};
+    for (const g of list) {
+      if (!ps[g.prov]) ps[g.prov] = { total: 0, dok: 0, yl: 0, unis: new Set() };
+      ps[g.prov].total++; g.isDok ? ps[g.prov].dok++ : ps[g.prov].yl++; ps[g.prov].unis.add(g.uni);
+      if (!us[g.uni]) us[g.uni] = { total: 0, dok: 0, yl: 0, prov: g.prov, region: g.region };
+      us[g.uni].total++; g.isDok ? us[g.uni].dok++ : us[g.uni].yl++;
+    }
+    curP = ps; curU = us;
+
+    root.querySelectorAll("#emLProvs .em-prov").forEach(el => {
+      const p = el.getAttribute("data-p"), s = ps[p], sel = st.selProv === p;
+      if (s && s.total > 0) {
+        const op = s.total <= 2 ? 0.24 : s.total <= 5 ? 0.48 : s.total <= 15 ? 0.72 : 0.94;
+        el.setAttribute("fill", "var(--em-turkuaz)"); el.setAttribute("fill-opacity", String(op));
+      } else {
+        el.setAttribute("fill", "var(--em-land)"); el.setAttribute("fill-opacity", "1");
+      }
+      el.setAttribute("stroke", sel ? "#FAB900" : "var(--em-card)");
+      el.setAttribute("stroke-width", sel ? "2.4" : "0.9");
+    });
+
+    const lf = $("emLFlows"); lf.innerHTML = "";
+    if (st.showFlows) {
+      const items = st.mapMode === "province"
+        ? Object.entries(ps).filter(([p]) => p !== "Malatya").map(([p, s]) => ({ x: MAP_DATA.provMeta[p].x, y: MAP_DATA.provMeta[p].y, t: s.total, sel: st.selProv === p }))
+        : Object.entries(us).filter(([u]) => u !== "İnönü").map(([u, s]) => ({ x: UNI_BY_NAME[u].x, y: UNI_BY_NAME[u].y, t: s.total, sel: st.selUni === u || (st.selProv === s.prov && !st.selUni) }));
+      for (const it of items) {
+        const dist = Math.hypot(it.x - ORIGIN.x, it.y - ORIGIN.y);
+        if (dist < 10) continue;
+        const mx = (ORIGIN.x + it.x) / 2, my = (ORIGIN.y + it.y) / 2 - Math.min(62, dist * 0.19);
+        lf.appendChild(sEl("path", {
+          d: `M${ORIGIN.x},${ORIGIN.y} Q${mx.toFixed(1)},${my.toFixed(1)} ${it.x},${it.y}`,
+          class: "em-arc", stroke: it.sel ? "#FAB900" : "var(--em-turkuaz-light)",
+          "stroke-width": Math.min(3.2, 0.85 + Math.sqrt(it.t) * 0.45).toFixed(2),
+          "stroke-opacity": (it.sel ? 0.96 : (st.selProv ? 0.12 : Math.min(0.52, 0.18 + Math.sqrt(it.t) * 0.08))).toFixed(2)
+        }));
+      }
+    }
+
+    const lm = $("emLMarks"), ll = $("emLLabels"); lm.innerHTML = ""; ll.innerHTML = "";
+    const drawNode = (key, x, y, s, isOrig, isSel, isUni) => {
+      const r = Math.min(20, (isUni ? 5.0 : 5.4) + Math.sqrt(s.total) * (isUni ? 2.0 : 1.9));
+      const isYlDom = !isOrig && s.yl > s.dok;
+      const col = isOrig ? "#FAB900" : (isYlDom ? "#FAB900" : "var(--em-turkuaz)");
+      const txtCol = (isOrig || isYlDom) ? "#000000" : "#FFFFFF";
+      const g = sEl("g", { class: "em-mgrp" });
+      if (isSel) g.appendChild(sEl("circle", { cx: x, cy: y, r: (r + 4.4).toFixed(1), fill: "none", stroke: "var(--em-text)", "stroke-width": "2", "stroke-dasharray": "3 2" }));
+      g.appendChild(sEl("circle", { cx: x, cy: y, r: r.toFixed(1), class: "em-mc", fill: col, "fill-opacity": isSel ? "1" : "0.94", stroke: isOrig ? "#004A61" : "var(--em-card)", "stroke-width": isSel || isOrig ? "2.2" : "1.3" }));
+      if (s.total >= 2 || (!isUni && r >= 7.5)) {
+        const t = sEl("text", { x, y: (y + 4).toFixed(1), "text-anchor": "middle", "font-size": "12", "font-weight": "700", fill: txtCol, style: "pointer-events:none;user-select:none;" });
+        t.textContent = String(s.total); g.appendChild(t);
+      }
+      g.addEventListener("mouseenter", e => isUni ? showUTip(e, key) : showPTip(e, key));
+      g.addEventListener("mousemove", moveTip);
+      g.addEventListener("mouseleave", hideTip);
+      g.addEventListener("click", e => {
+        if (dragged) return;
+        e.stopPropagation();
+        if (isUni) {
+          if (st.selUni === key) { st.selUni = null; st.selProv = null; }
+          else { st.selProv = UNI_BY_NAME[key].prov; st.selUni = key; }
+        } else {
+          st.selProv = (st.selProv === key && !st.selUni) ? null : key; st.selUni = null;
+        }
+        render();
+      });
+      lm.appendChild(g);
+
+      const showL = st.showLabels && (isUni ? (s.total >= 6 || isSel || st.zoom >= 1.9) : (s.total >= 5 || isSel || st.zoom >= 1.65));
+      if (showL) {
+        const lb = sEl("text", { x, y: (y - r - 4).toFixed(1), "text-anchor": "middle", "font-size": "12", "font-weight": (isOrig || isSel) ? "700" : "600", fill: "var(--em-text)", stroke: "var(--em-card)", "stroke-width": "3.2", "paint-order": "stroke" });
+        lb.textContent = (isUni && key.length > 20) ? key.slice(0, 18) + "…" : key;
+        ll.appendChild(lb);
+      }
+    };
+
+    if (st.mapMode === "province") {
+      Object.entries(ps).sort((a, b) => b[1].total - a[1].total).forEach(([p, s]) => drawNode(p, MAP_DATA.provMeta[p].x, MAP_DATA.provMeta[p].y, s, p === "Malatya", st.selProv === p, false));
+    } else {
+      Object.entries(us).sort((a, b) => b[1].total - a[1].total).forEach(([u, s]) => drawNode(u, UNI_BY_NAME[u].x, UNI_BY_NAME[u].y, s, u === "İnönü", st.selUni === u || (st.selProv === s.prov && !st.selUni), true));
+    }
+
+    const sb = $("emSelBadge");
+    if (st.selUni) { sb.classList.remove("em-hidden"); $("emSelTxt").textContent = `${st.selUni} Ü. (${st.selProv})`; }
+    else if (st.selProv) { sb.classList.remove("em-hidden"); $("emSelTxt").textContent = `${st.selProv} (${ps[st.selProv]?.total || 0} mezun)`; }
+    else sb.classList.add("em-hidden");
+    applyTx();
+  }
+
+  function renderKPIs(list) {
+    const dok = list.filter(g => g.isDok).length, yl = list.length - dok, dual = list.filter(g => g.isDual).length;
+    $("emKpiTotal").textContent = list.length;
+    $("emKpiRatio").textContent = `%${Math.round(list.length / GRADS.length * 100)}`;
+    $("emKpiSplit").innerHTML = st.level === "ALL_YL"
+      ? `<b>${yl}</b> Yalnız YL · <b>${dual}</b> YL+Dr. EBE`
+      : `<b>${dok}</b> Doktora · <b>${yl}</b> Yalnız YL${dual ? ` · <b>${dual}</b> YL+Dr.` : ""}`;
+    const uc = {}, pc = {}, rc = {}; let pf = 0, dc = 0, dr = 0;
+    for (const g of list) {
+      uc[g.uni] = (uc[g.uni] || 0) + 1; pc[g.prov] = (pc[g.prov] || 0) + 1; rc[g.region] = (rc[g.region] || 0) + 1;
+      if (g.title === "Prof. Dr.") pf++; else if (g.title === "Doç. Dr.") dc++; else if (g.title === "Dr. Öğr. Üyesi") dr++;
+    }
+    const ue = Object.entries(uc).sort((a, b) => b[1] - a[1]), re = Object.entries(rc).sort((a, b) => b[1] - a[1]);
+    $("emKpiUnis").textContent = ue.length;
+    $("emKpiTopUni").textContent = ue.length ? `En yoğun: ${ue[0][0]} (${ue[0][1]})` : "Eşleşen üniversite yok";
+    $("emKpiProvs").textContent = Object.keys(pc).length;
+    $("emKpiRegs").textContent = `${re.length} bölge`;
+    $("emKpiTopReg").textContent = re.length ? `En yoğun: ${re[0][0]} (${re[0][1]})` : "Eşleşen il yok";
+    const fac = pf + dc + dr;
+    $("emKpiFac").textContent = fac;
+    $("emKpiFacPct").textContent = list.length ? `%${Math.round(fac / list.length * 100)}` : "%0";
+    $("emKpiTitles").textContent = `${pf} Prof. · ${dc} Doç. · ${dr} Dr. Öğr. Üy.`;
+    $("emTabDir").textContent = list.length;
+    $("emTabUni").textContent = ue.length;
+  }
+
+  function degreeBadgeHtml(g) {
+    if (g.isDual) return `<span class="em-badge em-b-dual" title="Tezli YL (${g.ylYear}) ve Doktora (${g.year}) EBE">YL+Dr.</span>`;
+    return `<span class="em-badge ${g.isDok ? "em-b-dok" : "em-b-yl"}">${g.isDok ? "Doktora" : "Tezli YL"}</span>`;
+  }
+
+  function renderDetail(list) {
+    const p = $("emDetail");
+    if (st.selProv) {
+      const pg = list.filter(g => g.prov === st.selProv);
+      const uMap = {}; for (const g of pg) uMap[g.uni] = (uMap[g.uni] || 0) + 1;
+      const uList = Object.entries(uMap).sort((a, b) => b[1] - a[1]);
+      const shown = (st.selUni ? pg.filter(g => g.uni === st.selUni) : pg).slice().sort((a, b) => a.titleRank - b.titleRank || activeYear(a) - activeYear(b) || a.name.localeCompare(b.name, "tr"));
+      const pm = MAP_DATA.provMeta[st.selProv], dok = shown.filter(g => g.isDok).length, yl = shown.length - dok;
+      p.innerHTML = `
+        <div class="em-detail-hd">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+            <div style="min-width:0;">
+              <div style="font-size:12px;color:var(--em-muted);">${esc(pm.region)} · Plaka ${pm.plate}</div>
+              <div style="font-size:15px;font-weight:700;margin-top:2px;font-family:var(--em-font-display);">${st.selUni ? esc(st.selUni) + " Ü." : esc(st.selProv)}</div>
+            </div>
+            <button id="emBackBtn" type="button" class="em-btn">← Tümü</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+            <span class="em-badge em-b-turk">${shown.length} mezun</span>
+            <span class="em-badge em-b-dok">Doktora: ${dok}</span>
+            <span class="em-badge em-b-yl">Yalnız YL: ${yl}</span>
+          </div>
+          ${uList.length > 1 ? `<div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;"><button data-su="ALL" type="button" class="em-sub-btn ${!st.selUni ? "em-active" : ""}">Tümü (${pg.length})</button>${uList.map(([u, c]) => `<button data-su="${esc(u)}" type="button" class="em-sub-btn ${st.selUni === u ? "em-active" : ""}">${esc(u)} (${c})</button>`).join("")}</div>` : ""}
+        </div>
+        <div class="em-detail-bd">
+          ${shown.length === 0 ? `<div style="padding:32px;text-align:center;color:var(--em-muted);font-size:12.5px;">Bu ilde mevcut filtrelere uyan mezun bulunmuyor.</div>` : shown.map(g => `
+            <div class="em-gcard ${g.isDok ? "" : "em-gcard-yl"}">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+                <div style="min-width:0;">
+                  <div style="font-size:12px;font-weight:600;color:var(--em-turkuaz);">${esc(g.title)}</div>
+                  <div style="font-size:13.5px;font-weight:700;line-height:1.3;">${esc(g.displayName)}</div>
+                </div>
+                <div style="display:flex;gap:4px;flex-shrink:0;">
+                  ${degreeBadgeHtml(g)}
+                  <span class="em-badge em-b-yr">${activeYear(g)}</span>
+                </div>
+              </div>
+              <div style="font-size:12.5px;">${esc(activeProg(g))}${g.isDual && st.level !== "ALL_YL" ? ` <span style="font-size:12px;color:var(--em-muted);">(YL: ${g.ylYear}${g.ylProg !== g.program ? ", " + esc(g.ylProg) : ""})</span>` : ""}</div>
+              <div style="font-size:12px;color:var(--em-muted);"><b style="color:var(--em-text);">${esc(g.uni)}</b>${g.unit ? ` · ${esc(g.unit)}` : ""}${g.dept ? ` · ${esc(g.dept)}` : ""}</div>
+            </div>`).join("")}
+        </div>`;
+      p.querySelector("#emBackBtn")?.addEventListener("click", () => { st.selProv = null; st.selUni = null; render(); });
+      p.querySelectorAll(".em-sub-btn").forEach(b => b.addEventListener("click", () => { st.selUni = b.dataset.su === "ALL" ? null : b.dataset.su; render(); }));
+      return;
+    }
+
+    const isU = st.mapMode === "university", cnt = {};
+    for (const g of list) {
+      const k = isU ? g.uni : g.prov;
+      if (!cnt[k]) cnt[k] = { total: 0, dok: 0, yl: 0, prov: g.prov };
+      cnt[k].total++; g.isDok ? cnt[k].dok++ : cnt[k].yl++;
+    }
+    const ranked = Object.entries(cnt).sort((a, b) => b[1].total - a[1].total || a[0].localeCompare(b[0], "tr"));
+    const mx = ranked.length ? ranked[0][1].total : 1;
+    p.innerHTML = `
+      <div class="em-detail-hd">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <strong style="font-size:14px;font-family:var(--em-font-display);">${isU ? "En Çok Mezun Bulunan Üniversiteler" : "En Çok Mezun Bulunan İller"}</strong>
+          <span class="em-chip">${ranked.length} ${isU ? "üni." : "il"}</span>
+        </div>
+        <div style="font-size:12px;color:var(--em-muted);margin-top:3px;">Mezun listesini görmek için haritadan veya aşağıdan bir ${isU ? "üniversite" : "il"} seçin.</div>
+      </div>
+      <div class="em-detail-bd" style="gap:3px;">
+        ${ranked.length === 0 ? `<div style="padding:32px;text-align:center;color:var(--em-muted);">Eşleşen kayıt bulunamadı.</div>` : ranked.map(([k, s], i) => {
+          const pct = Math.max(4, Math.round(s.total / mx * 100)), dp = Math.round(s.dok / s.total * 100);
+          return `<button type="button" data-pk="${esc(k)}" class="em-rank-btn">
+            <div style="display:flex;justify-content:space-between;gap:8px;font-size:12.5px;">
+              <div style="display:flex;gap:6px;min-width:0;"><span style="width:22px;text-align:right;color:var(--em-muted);flex-shrink:0;">${i + 1}.</span><span style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(k)}</span></div>
+              <strong style="flex-shrink:0;">${s.total}</strong>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding-left:28px;">
+              <div class="em-track"><div style="width:${(pct * dp / 100).toFixed(1)}%;background:var(--em-turkuaz);"></div><div style="width:${(pct * (100 - dp) / 100).toFixed(1)}%;background:#FAB900;"></div></div>
+              <span style="font-size:12px;color:var(--em-muted);flex-shrink:0;">${s.dok}D/${s.yl}Y</span>
+            </div>
+          </button>`;
+        }).join("")}
+      </div>`;
+    p.querySelectorAll(".em-rank-btn").forEach(b => b.addEventListener("click", () => {
+      const k = b.dataset.pk;
+      if (isU) { const u = UNI_BY_NAME[k]; st.selProv = u.prov; st.selUni = k; zoomPt(u.x, u.y, 2.3); }
+      else { const pm = MAP_DATA.provMeta[k]; st.selProv = k; st.selUni = null; zoomPt(pm.x, pm.y, 2.2); }
+      render();
+    }));
+  }
+
+  function renderDir(list) {
+    const rows = (st.selProv ? list.filter(g => g.prov === st.selProv && (!st.selUni || g.uni === st.selUni)) : list).slice();
+    rows.sort((a, b) => st.sort === "year_desc" ? (activeYear(b) - activeYear(a) || a.titleRank - b.titleRank || a.name.localeCompare(b.name, "tr"))
+      : st.sort === "year_asc" ? (activeYear(a) - activeYear(b) || a.titleRank - b.titleRank || a.name.localeCompare(b.name, "tr"))
+      : st.sort === "name_asc" ? a.name.localeCompare(b.name, "tr")
+      : st.sort === "uni_asc" ? (a.uni.localeCompare(b.uni, "tr") || a.titleRank - b.titleRank)
+      : (a.titleRank - b.titleRank || activeYear(b) - activeYear(a) || a.name.localeCompare(b.name, "tr")));
+    $("emDirStatus").textContent = st.selProv ? `${st.selUni ? st.selUni + " Ü." : st.selProv} seçili — ${rows.length} mezun listeleniyor` : `Toplam ${rows.length} mezun listeleniyor (satıra tıklayarak haritada odaklanın)`;
+    const tb = $("emDirBody");
+    tb.innerHTML = rows.length === 0 ? `<tr><td colspan="7" style="padding:24px;text-align:center;color:var(--em-muted);">Kayıt bulunamadı.</td></tr>`
+      : rows.map(g => `<tr data-p="${esc(g.prov)}" data-u="${esc(g.uni)}">
+        <td style="font-weight:600;white-space:nowrap;">${esc(g.displayName)}</td>
+        <td style="white-space:nowrap;">${degreeBadgeHtml(g)}</td>
+        <td style="white-space:nowrap;">${esc(g.title)}</td>
+        <td>${esc(activeProg(g))}${g.isDual && st.level !== "ALL_YL" ? `<div style="font-size:12px;color:var(--em-muted);">YL: ${g.ylYear}${g.ylProg !== g.program ? " · " + esc(g.ylProg) : ""}</div>` : ""}</td>
+        <td style="text-align:center;color:var(--em-muted);font-variant-numeric:tabular-nums;">${activeYear(g)}</td>
+        <td style="white-space:nowrap;"><div style="font-weight:600;">${esc(g.uni)}</div><div style="font-size:12px;color:var(--em-muted);">${esc(g.prov)}</div></td>
+        <td><div>${esc(g.unit || "—")}</div>${g.dept ? `<div style="font-size:12px;color:var(--em-muted);">${esc(g.dept)}</div>` : ""}</td>
+      </tr>`).join("");
+    tb.querySelectorAll("tr[data-p]").forEach(tr => tr.addEventListener("click", () => {
+      st.selProv = tr.dataset.p; st.selUni = st.mapMode === "university" ? tr.dataset.u : null;
+      const u = UNI_BY_NAME[tr.dataset.u]; zoomPt(u.x, u.y, 2.2); render();
+      stage.scrollIntoView({ behavior: "smooth", block: "center" });
+    }));
+  }
+
+  function renderBars(id, items, activeKey, onClick) {
+    const el = $(id), mx = Math.max(1, ...items.map(i => i.t));
+    el.innerHTML = items.map(i => `<button type="button" data-k="${esc(i.k)}" class="em-cbar ${activeKey === i.k ? "em-active" : ""}">
+      <div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;margin-bottom:3px;">
+        <span style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(i.k)}</span>
+        <span style="color:var(--em-muted);flex-shrink:0;"><b style="color:var(--em-text);">${i.t}</b> (${i.d}D · ${i.y}Y)</span>
+      </div>
+      <div class="em-track" style="height:8px;"><div style="width:${(i.d / mx * 100).toFixed(1)}%;background:var(--em-turkuaz);"></div><div style="width:${(i.y / mx * 100).toFixed(1)}%;background:#FAB900;"></div></div>
+    </button>`).join("");
+    el.querySelectorAll(".em-cbar").forEach(b => b.addEventListener("click", () => onClick(b.dataset.k)));
+  }
+
+  function renderCharts(list) {
+    const mk = (keys, fn) => keys.map(k => { const r = list.filter(g => fn(g) === k); const d = r.filter(g => g.isDok).length; return { k, t: r.length, d, y: r.length - d }; });
+    renderBars("emCTitles", mk(ALUMNI_V2.titles, g => g.title), st.title, k => { st.title = st.title === k ? "ALL" : k; render(); });
+    renderBars("emCRegs", mk(ALL_REGIONS, g => g.region).sort((a, b) => b.t - a.t), st.region, k => { st.region = st.region === k ? "ALL" : k; render(); });
+    renderBars("emCProgs", mk(ALUMNI_V2.progs, g => activeProg(g)).sort((a, b) => b.t - a.t), st.program, k => { st.program = st.program === k ? "ALL" : k; render(); });
+
+    const yd = ALL_YEARS.map(y => { const r = list.filter(g => activeYear(g) === y); const d = r.filter(g => g.isDok).length; return { y, t: r.length, d, l: r.length - d }; });
+    const my = Math.max(1, ...yd.map(d => d.t)), W = 540, H = 205, pL = 28, pR = 10, pT = 22, pB = 32, pw = W - pL - pR, ph = H - pT - pB, step = pw / yd.length, bw = Math.max(12, step - 8);
+    const gl = [0, 0.25, 0.5, 0.75, 1].map(f => { const yy = pT + ph - f * ph; return `<line x1="${pL}" y1="${yy.toFixed(1)}" x2="${W - pR}" y2="${yy.toFixed(1)}" stroke="var(--em-border-soft)" stroke-dasharray="${f ? "2 3" : ""}"/><text x="${pL - 5}" y="${(yy + 4).toFixed(1)}" text-anchor="end" font-size="12" fill="var(--em-muted)">${Math.round(my * f)}</text>`; }).join("");
+    const bs = yd.map((d, i) => {
+      const bx = pL + i * step + (step - bw) / 2, hd = d.d / my * ph, hl = d.l / my * ph, y1 = pT + ph - hd, y2 = y1 - hl, sg = st.yearMin === d.y && st.yearMax === d.y;
+      return `<g class="em-ybar" data-y="${d.y}" style="cursor:pointer;"><title>${d.y}: Toplam ${d.t} (${d.d} Doktora, ${d.l} Yalnız YL)</title>
+        <rect x="${bx.toFixed(1)}" y="${pT}" width="${bw.toFixed(1)}" height="${ph}" fill="${sg ? "var(--em-turkuaz)" : "transparent"}" fill-opacity="${sg ? "0.14" : "0"}" rx="3"/>
+        ${hd > 0 ? `<rect x="${bx.toFixed(1)}" y="${y1.toFixed(1)}" width="${bw.toFixed(1)}" height="${hd.toFixed(1)}" fill="var(--em-turkuaz)" rx="2"/>` : ""}
+        ${hl > 0 ? `<rect x="${bx.toFixed(1)}" y="${y2.toFixed(1)}" width="${bw.toFixed(1)}" height="${hl.toFixed(1)}" fill="#FAB900" rx="2"/>` : ""}
+        ${d.t > 0 ? `<text x="${(bx + bw / 2).toFixed(1)}" y="${(y2 - 4).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--em-text)">${d.t}</text>` : ""}
+        <text x="${(bx + bw / 2).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="12" fill="${sg ? "var(--em-turkuaz)" : "var(--em-muted)"}" font-weight="${sg ? "700" : "500"}">${String(d.y).slice(2)}</text></g>`;
+    }).join("");
+    const cy = $("emCYears");
+    cy.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;min-width:430px;height:auto;display:block;">${gl}${bs}</svg>`;
+    cy.querySelectorAll(".em-ybar").forEach(el => el.addEventListener("click", () => {
+      const y = Number(el.dataset.y);
+      if (st.yearMin === y && st.yearMax === y) { st.yearMin = 2010; st.yearMax = 2026; } else { st.yearMin = y; st.yearMax = y; }
+      render();
+    }));
+  }
+
+  function renderUnis(list) {
+    const c = {};
+    for (const g of list) {
+      if (!c[g.uni]) c[g.uni] = { t: 0, d: 0, y: 0, p: g.prov, pf: 0, dc: 0 };
+      c[g.uni].t++; g.isDok ? c[g.uni].d++ : c[g.uni].y++;
+      if (g.title === "Prof. Dr.") c[g.uni].pf++; if (g.title === "Doç. Dr.") c[g.uni].dc++;
+    }
+    const arr = Object.entries(c).sort((a, b) => b[1].t - a[1].t || a[0].localeCompare(b[0], "tr"));
+    const ug = $("emUGrid");
+    ug.innerHTML = arr.length === 0 ? `<div style="grid-column:1/-1;padding:24px;text-align:center;color:var(--em-muted);">Eşleşen üniversite yok.</div>`
+      : arr.map(([u, s], i) => `<button type="button" data-u="${esc(u)}" class="em-ucard">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;width:100%;">
+          <div style="min-width:0;"><div style="font-size:12px;color:var(--em-muted);">#${i + 1} · ${esc(s.p)}</div><div style="font-size:13.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(u)}</div></div>
+          <span class="em-badge em-b-turk">${s.t}</span>
+        </div>
+        <div style="font-size:12px;color:var(--em-muted);">Doktora: <b style="color:var(--em-text);">${s.d}</b> · Yalnız YL: <b style="color:var(--em-text);">${s.y}</b>${(s.pf + s.dc) ? ` · ${s.pf}P / ${s.dc}Dç` : ""}</div>
+      </button>`).join("");
+    ug.querySelectorAll(".em-ucard").forEach(b => b.addEventListener("click", () => {
+      const u = UNI_BY_NAME[b.dataset.u]; st.selProv = u.prov; st.selUni = b.dataset.u; zoomPt(u.x, u.y, 2.3); render();
+      stage.scrollIntoView({ behavior: "smooth", block: "center" });
+    }));
+  }
+
+  function syncUI() {
+    root.querySelectorAll(".em-lvl").forEach(b => b.classList.toggle("em-active", b.dataset.lvl === st.level));
+    root.querySelectorAll(".em-mode").forEach(b => b.classList.toggle("em-active", b.dataset.mode === st.mapMode));
+    root.querySelectorAll(".em-tab-btn").forEach(b => b.classList.toggle("em-active", b.dataset.tab === st.tab));
+    root.querySelectorAll(".em-tab-pane").forEach(p => p.classList.toggle("em-hidden", p.id !== `emPane-${st.tab}`));
+    $("emProg").value = st.program; $("emTitle").value = st.title; $("emReg").value = st.region;
+    $("emYrMin").value = String(st.yearMin); $("emYrMax").value = String(st.yearMax);
+    $("emYrTxt").textContent = `${st.yearMin} – ${st.yearMax}`;
+    $("emSearch").value = st.search;
+    $("emBtnReset").classList.toggle("em-hidden", !isFiltered());
+    const sc = [st.program !== "ALL", st.title !== "ALL", st.region !== "ALL", st.yearMin !== 2010 || st.yearMax !== 2026].filter(Boolean).length;
+    $("emSecCnt").textContent = String(sc); $("emSecCnt").classList.toggle("em-hidden", sc === 0);
+    updFoc();
+  }
+
+  function render() {
+    const list = filteredList();
+    syncUI(); renderKPIs(list); renderMap(list); renderDetail(list); renderDir(list); renderCharts(list); renderUnis(list);
+  }
+
+  $("emProg").innerHTML = `<option value="ALL">Tüm Programlar (13)</option>` + ALUMNI_V2.progs.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join("");
+  $("emTitle").innerHTML = `<option value="ALL">Tüm Unvanlar</option>` + ALUMNI_V2.titles.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+  $("emReg").innerHTML = `<option value="ALL">Tüm Bölgeler (7)</option>` + ALL_REGIONS.map(r => `<option value="${esc(r)}">${esc(r)}</option>`).join("");
+  const yOpts = ALL_YEARS.map(y => `<option value="${y}">${y}</option>`).join("");
+  $("emYrMin").innerHTML = yOpts; $("emYrMax").innerHTML = yOpts;
+
+  root.querySelectorAll(".em-lvl").forEach(b => b.addEventListener("click", () => { st.level = b.dataset.lvl; render(); }));
+  root.querySelectorAll(".em-mode").forEach(b => b.addEventListener("click", () => { st.mapMode = b.dataset.mode; if (st.mapMode === "province") st.selUni = null; render(); }));
+  root.querySelectorAll(".em-tab-btn").forEach(b => b.addEventListener("click", () => { st.tab = b.dataset.tab; syncUI(); }));
+  root.querySelectorAll(".em-focus-pill").forEach(b => b.addEventListener("click", () => { const f = FOC[b.dataset.foc]; st.zoom = f.zoom; st.panX = f.panX; st.panY = f.panY; st.foc = b.dataset.foc; renderMap(filteredList()); updFoc(); }));
+  $("emSearch").addEventListener("input", e => { st.search = e.target.value; render(); });
+  $("emProg").addEventListener("change", e => { st.program = e.target.value; render(); });
+  $("emTitle").addEventListener("change", e => { st.title = e.target.value; render(); });
+  $("emReg").addEventListener("change", e => { st.region = e.target.value; render(); });
+  $("emYrMin").addEventListener("change", e => { st.yearMin = Number(e.target.value); if (st.yearMin > st.yearMax) st.yearMax = st.yearMin; render(); });
+  $("emYrMax").addEventListener("change", e => { st.yearMax = Number(e.target.value); if (st.yearMax < st.yearMin) st.yearMin = st.yearMax; render(); });
+  $("emFlows").addEventListener("change", e => { st.showFlows = e.target.checked; renderMap(filteredList()); });
+  $("emLabels").addEventListener("change", e => { st.showLabels = e.target.checked; renderMap(filteredList()); });
+  $("emZIn").addEventListener("click", () => zoomAt(1.3));
+  $("emZOut").addEventListener("click", () => zoomAt(0.75));
+  $("emZRst").addEventListener("click", () => { st.zoom = 1; st.panX = 0; st.panY = 0; st.foc = "ALL"; updFoc(); renderMap(filteredList()); });
+  $("emSelClr").addEventListener("click", () => { st.selProv = null; st.selUni = null; render(); });
+  $("emBtnReset").addEventListener("click", () => {
+    st.level = "ALL"; st.program = "ALL"; st.title = "ALL"; st.region = "ALL"; st.yearMin = 2010; st.yearMax = 2026;
+    st.search = ""; st.selProv = null; st.selUni = null; st.zoom = 1; st.panX = 0; st.panY = 0; st.foc = "ALL"; render();
+  });
+  $("emDirSort").addEventListener("change", e => { st.sort = e.target.value; renderDir(filteredList()); });
+  $("emBtnTheme").addEventListener("click", () => {
+    root.classList.toggle("em-dark");
+    $("emBtnTheme").textContent = root.classList.contains("em-dark") ? "Açık Tema" : "Koyu Tema";
+  });
+  $("emMobBtn").addEventListener("click", () => { st.mobOpen = !st.mobOpen; $("emSecFilters").classList.toggle("em-open", st.mobOpen); });
+  $("emBtnCsv").addEventListener("click", () => {
+    const rows = filteredList(), q = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const lines = [
+      ["Ad Soyad","Derece","EBE Çift Derece","Program","Mezuniyet Yılı","YL Yılı","Unvan","Üniversite","İl","Bölge","Birim","Bölüm"].map(q).join(","),
+      ...rows.map(g => [g.name, g.level, g.isDual ? "YL+Dr." : "", activeProg(g), activeYear(g), g.ylYear || "", g.title, g.uni, g.prov, g.region, g.unit, g.dept].map(q).join(","))
+    ];
+    const blob = new Blob(["\uFEFF" + lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob), a = document.createElement("a");
+    a.href = url; a.download = `inonu_ebe_mezun_haritasi_${rows.length}.csv`; document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
+  });
+
+  svg.addEventListener("wheel", e => {
+    e.preventDefault();
+    const r = svg.getBoundingClientRect();
+    zoomAt(e.deltaY < 0 ? 1.18 : 0.85, (e.clientX - r.left) / r.width * 1000, (e.clientY - r.top) / r.height * 460);
+  }, { passive: false });
+  svg.addEventListener("pointerdown", e => { if (e.button !== 0) return; dragging = true; dragged = false; dStart = { x: e.clientX, y: e.clientY, panX: st.panX, panY: st.panY }; });
+  window.addEventListener("pointermove", e => {
+    if (!dragging) return;
+    const dx = e.clientX - dStart.x, dy = e.clientY - dStart.y;
+    if (Math.hypot(dx, dy) > 5) dragged = true;
+    if (!dragged) return;
+    const r = svg.getBoundingClientRect();
+    st.panX = dStart.panX + dx / r.width * 1000; st.panY = dStart.panY + dy / r.height * 460; applyTx();
+  });
+  window.addEventListener("pointerup", () => { if (dragging) { dragging = false; setTimeout(() => { dragged = false; }, 20); } });
+  svg.addEventListener("click", () => { if (!dragged && (st.selProv || st.selUni)) { st.selProv = null; st.selUni = null; render(); } });
+
+  initMap();
+  render();
+})();
+</script>
+
+  </div>
+  <script>
+    (function() {
+      const p = new URLSearchParams(window.location.search);
+      if (p.get("embed") === "1") document.body.classList.add("embed-mode");
+      if (p.get("theme") === "dark") document.getElementById("ebe-map-app")?.classList.add("em-dark");
+      if (window.parent && window.parent !== window && typeof ResizeObserver !== "undefined") {
+        new ResizeObserver(() => {
+          try { window.parent.postMessage({ type: "ebe-mezun-haritasi-height", height: document.documentElement.scrollHeight }, "*"); } catch (_) {}
+        }).observe(document.body);
+      }
+    })();
+  </script>
+</body>
+</html>
